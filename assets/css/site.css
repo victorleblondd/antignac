@@ -712,8 +712,13 @@ td { font-variant-numeric: tabular-nums; }
   .bandeau-haut, .navigation, .bouton-menu, .acces-rapides, .pied-grille, .pied-viaduc, .filtres, .filtres-actes, .sommaire, .heros::before, .heros-diapos, .heros-photo { display: none !important; }
   body { background: #fff; color: #000; font-size: 11pt; }
   .entete-page, .heros { background: none !important; color: #000; min-height: 0; padding: 0; }
-  .entete-page h1, .heros h1, .heros p, .heros h1 .nom-commune { color: #000; }
+  .entete-page h1, .entete-page .chapo, .entete-page nav *, .heros h1, .heros p, .heros h1 .nom-commune, .heros-chiffres li span { color: #000 !important; }
+  .heros-contenu { padding-block: 24px !important; max-width: none; }
+  .panneau, .carte, .collecte-mois, .agenda-item, figure, tr { break-inside: avoid; }
+  h2, h3 { break-after: avoid; }
+  .collecte-mois .prochaine time { background: none; color: #000; outline: 2px solid #000; }
   .avis-texte-corps { background: none; }
   details > * { display: block !important; }
+  details::details-content { display: block; height: auto; content-visibility: visible; }
   a { color: #000; }
 }
