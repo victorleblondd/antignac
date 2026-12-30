@@ -59,7 +59,7 @@ Les textes sont réécrits pour ce site. Seuls les avis de la mairie et l'arrêt
 4. Un avis qui vient d'un autre organisme (la communauté de communes, par exemple) porte son nom dans le champ
    `source`, et l'adresse de sa page dans `source_lien`.
 
-L'avis apparaît alors sur la page Infos & Alertes. L'accueil montre les trois plus récents, sans ceux dont
+L'avis apparaît alors sur la page Infos & Alertes. L'accueil montre les quatre plus récents, sans ceux dont
 la date `fin` est passée. Une alerte récente s'affiche aussi en bandeau rouge sur l'accueil pendant 3 jours
 (ou jusqu'à la date indiquée dans `bandeau_jusquau`). Les thèmes du filtre se règlent dans `_data/themes_avis.yml`.
 
