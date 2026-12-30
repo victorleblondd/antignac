@@ -178,7 +178,7 @@ GitHub crée alors la Release correspondante (`.github/workflows/publier-version
   - Père Igor, 26 juin 2014, licence CC BY-SA 4.0 :
     [l'église au bout de la rue](https://commons.wikimedia.org/wiki/File:Antignac_(15)_village.JPG),
     [la chapelle sur son rocher](https://commons.wikimedia.org/wiki/File:Antignac_(15)_ND_du_Roc-Vignonnet.JPG),
-    [la maison Renaissance](https://commons.wikimedia.org/wiki/File:Antignac_(15)_maison_Renaissance.JPG) (rognée) ;
+    [la maison Renaissance](https://commons.wikimedia.org/wiki/File:Antignac_(15)_maison_Renaissance.JPG) (rognée ; un ancien numéro de téléphone a été rendu illisible) ;
   - OliBac, 19 juillet 2010, licence CC BY 3.0 :
     [l'église Saint-Pierre](https://commons.wikimedia.org/wiki/File:Antignac_eglise_Saint-Victor.jpg) ;
   - EmDee, licence CC BY-SA 3.0 :

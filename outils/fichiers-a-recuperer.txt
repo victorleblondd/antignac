@@ -43,8 +43,8 @@ https://upload.wikimedia.org/wikipedia/commons/e/e8/Antignac_eglise_Saint-Victor
 # Découvrir : la chapelle du Roc-Vignonnet sur son rocher : Père Igor, 26 juin 2014, CC BY-SA 4.0
 https://upload.wikimedia.org/wikipedia/commons/b/bd/Antignac_%2815%29_ND_du_Roc-Vignonnet.JPG  assets/images/chapelle-sur-son-rocher.jpg  1200  0  0  78
 
-# Découvrir : une maison Renaissance du bourg (rognée à gauche : une voiture) : Père Igor, 26 juin 2014, CC BY-SA 4.0
-https://upload.wikimedia.org/wikipedia/commons/8/89/Antignac_%2815%29_maison_Renaissance.JPG  assets/images/maison-renaissance.jpg  1200  0  13  78
+# Découvrir : une maison Renaissance du bourg (rognée à gauche : une voiture ; ancien numéro de téléphone de la vitrine rendu illisible) : Père Igor, 26 juin 2014, CC BY-SA 4.0
+https://upload.wikimedia.org/wikipedia/commons/8/89/Antignac_%2815%29_maison_Renaissance.JPG  assets/images/maison-renaissance.jpg  1200  0  13  78  flou=56.8-80-62.8-82.8
 
 # Découvrir : la Sumène : Tournasol7, 26 mai 2024, CC BY 4.0
 https://upload.wikimedia.org/wikipedia/commons/d/d8/Sumene_river_in_Antignac_%281%29.jpg  assets/images/la-sumene.jpg  1200  0  0  78
