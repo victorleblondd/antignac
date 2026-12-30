@@ -1,0 +1,36 @@
+# Coordonnées et horaires de la mairie — utilisés dans l'en-tête, le pied de page et les pages.
+# Modifier ici une seule fois : tout le site se met à jour.
+# Sources : l'avis « Infos pratiques mairie » publié par la mairie (10 février 2026) et l'annuaire de
+# l'administration Service-Public (fiche « Mairie - Antignac », modifiée le 5 mai 2026).
+# Écart : Service-Public ferme la mairie à 12 h le mardi matin ; la mairie écrit 12 h 15 (horaire retenu).
+
+nom: "Mairie d'Antignac"
+adresse_ligne1: "19 rue Paul-Antoine-Mirande"
+adresse_ligne2: "15240 Antignac"
+telephone: "04 71 40 21 16"
+telephone_lien: "+33471402116"
+email: "mairie.antignac@orange.fr"
+
+facebook: "https://www.facebook.com/profile.php?id=61578523703987"
+
+# Horaires d'ouverture du secrétariat de mairie
+# (champs facultatifs : matin, apres_midi ; ferme: true pour un jour de fermeture)
+horaires_court: "le lundi et le mardi toute la journée, le jeudi et le vendredi matin"
+horaires_note: "Fermée le mercredi, le samedi et le dimanche."
+horaires:
+  - jour: Lundi
+    matin: "8 h 45 – 12 h 15"
+    apres_midi: "13 h 45 – 17 h 30"
+  - jour: Mardi
+    matin: "8 h 45 – 12 h 15"
+    apres_midi: "14 h – 17 h"
+  - jour: Mercredi
+    ferme: true
+  - jour: Jeudi
+    matin: "8 h 45 – 12 h 15"
+  - jour: Vendredi
+    matin: "8 h 45 – 12 h 15"
+  - jour: Samedi
+    ferme: true
+  - jour: Dimanche
+    ferme: true

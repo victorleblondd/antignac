@@ -1,0 +1,12 @@
+# Thèmes des avis (page Infos & Alertes) : les boutons du filtre, dans l'ordre d'affichage.
+# Un thème sans avis n'est pas affiché. Le « code » s'écrit dans le champ « theme » des avis.
+- code: eau
+  nom: "Eau"
+- code: travaux
+  nom: "Travaux et circulation"
+- code: dechets
+  nom: "Déchets"
+- code: mairie
+  nom: "Mairie et services"
+- code: vie
+  nom: "Vie locale"

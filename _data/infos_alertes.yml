@@ -1,0 +1,224 @@
+# =====================================================================
+#  INFOS & ALERTES DE LA MAIRIE
+#  La publication la plus récente se place TOUT EN HAUT de la liste.
+#
+#  Ajouter un avis en PDF :
+#    1. Déposer le fichier PDF dans le dossier  documents/infos-alertes/
+#       Nom conseillé : AAAA-MM-JJ-sujet-court.pdf  (sans accents ni espaces)
+#       (ou ajouter son adresse dans outils/fichiers-a-recuperer.txt : voir README.md)
+#    2. Copier le modèle ci-dessous tout en haut de la liste, puis le remplir.
+#
+#  - date: "AAAA-MM-JJ"               date de l'avis
+#    heure: "HH:MM"                   facultatif
+#    type: alerte                     alerte (rouge) ou info
+#    theme: eau                       eau, travaux, dechets, mairie ou vie : voir _data/themes_avis.yml
+#    titre: "Titre de l'avis"
+#    resume: "Une ou deux phrases qui disent l'essentiel."
+#    fin: "AAAA-MM-JJ"                facultatif : dernier jour utile. Ensuite, l'avis ne figure plus parmi
+#                                     les derniers avis de l'accueil (il reste sur la page Infos & Alertes)
+#    pdf: "AAAA-MM-JJ-sujet-court.pdf"    facultatif : nom exact du fichier déposé
+#    bandeau_jusquau: "AAAA-MM-JJ"    facultatif : bandeau rouge sur l'accueil
+#                                     jusqu'à cette date incluse (alertes)
+#    source: "Sumène Artense communauté"  facultatif : quand l'information ne vient pas de la mairie
+#    source_lien: "https://…"         facultatif : la page d'origine (avec « source »)
+#    lien: "/conseil-municipal/"      facultatif : page du site (ou adresse complète) à ouvrir
+#    lien_texte: "Texte du lien"      (avec « lien »)
+#    texte: |                         le texte complet de l'avis, en HTML simple
+#      <p>…</p>
+#    photos:                          facultatif : photos sous le texte de l'avis
+#      - fichier: "nom.jpg"           déposé dans assets/images/avis/
+#        alt: "Ce que montre la photo."
+#        largeur: 1000                dimensions du fichier, en pixels
+#        hauteur: 750
+#
+#  Le champ « texte » est indispensable quand l'avis est une affiche (image ou PDF scanné) :
+#  il reprend toutes ses informations, pour les personnes qui ne peuvent pas lire l'image.
+# =====================================================================
+
+- date: "2026-12-18"
+  type: info
+  theme: dechets
+  titre: "Ordures ménagères : le calendrier de collecte 2027"
+  resume: "Un mercredi sur deux, puis tous les vendredis du 29 mai au 3 octobre. Première collecte de l'année : le mercredi 13 janvier."
+  pdf: "2026-12-18-calendrier-collecte-2027.pdf"
+  lien: "/vie-pratique/#collecte"
+  lien_texte: "Toutes les dates, mois par mois"
+  texte: |
+    <p><strong>Calendrier 2027 de collecte des ordures ménagères, à Antignac.</strong></p>
+    <ul>
+      <li>Du 1<sup>er</sup>&nbsp;janvier au 28&nbsp;mai et du 4&nbsp;octobre au 31&nbsp;décembre&nbsp;: collecte le <strong>mercredi</strong>, tous les 15&nbsp;jours, lors des semaines paires.</li>
+      <li>Du 29&nbsp;mai au 3&nbsp;octobre&nbsp;: collecte le <strong>vendredi</strong>, toutes les semaines.</li>
+    </ul>
+    <table>
+      <caption>Les jours de collecte en 2027</caption>
+      <thead><tr><th scope="col">Mois</th><th scope="col">Jour</th><th scope="col">Dates</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Janvier</th><td>Mercredi</td><td>13 et 27</td></tr>
+        <tr><th scope="row">Février</th><td>Mercredi</td><td>10 et 24</td></tr>
+        <tr><th scope="row">Mars</th><td>Mercredi</td><td>10 et 24</td></tr>
+        <tr><th scope="row">Avril</th><td>Mercredi</td><td>7 et 21</td></tr>
+        <tr><th scope="row">Mai</th><td>Mercredi</td><td>5 et 19</td></tr>
+        <tr><th scope="row">Juin</th><td>Vendredi</td><td>4, 11, 18 et 25</td></tr>
+        <tr><th scope="row">Juillet</th><td>Vendredi</td><td>2, 9, 16, 23 et 30</td></tr>
+        <tr><th scope="row">Août</th><td>Vendredi</td><td>6, 13, 20 et 27</td></tr>
+        <tr><th scope="row">Septembre</th><td>Vendredi</td><td>3, 10, 17 et 24</td></tr>
+        <tr><th scope="row">Octobre</th><td>Vendredi, puis mercredi</td><td>1<sup>er</sup>, puis 6 et 20</td></tr>
+        <tr><th scope="row">Novembre</th><td>Mercredi</td><td>3 et 17</td></tr>
+        <tr><th scope="row">Décembre</th><td>Mercredi</td><td>1<sup>er</sup>, 15 et 29</td></tr>
+      </tbody>
+    </table>
+    <p><strong>Semaines paires ou impaires&nbsp;?</strong> Pour se repérer, la collecte est répartie selon les semaines paires et impaires. L'année compte 52&nbsp;semaines&nbsp;: 1, 3, 5… à 51&nbsp;semaines impaires et 2, 4, 6… semaines paires.</p>
+    <p><strong>Jour férié</strong>&nbsp;: la collecte est rattrapée avant ou après, selon ce qui est indiqué dans le calendrier.</p>
+    <p><strong>Consignes</strong></p>
+    <ul>
+      <li>Sortir sa poubelle la veille.</li>
+      <li>Visible sur la voie publique.</li>
+      <li>Couvercle fermé.</li>
+      <li>Ordures dans des sacs fermés.</li>
+      <li>Aucun sac ou déchet au sol.</li>
+    </ul>
+    <p>Ma poubelle peut être refusée (s'il y a trop d'erreurs de tri, des objets destinés à la déchetterie…). Composter et trier est obligatoire.</p>
+    <p><strong>Qui contacter pour en savoir plus&nbsp;?</strong> Sumène Artense communauté, au <a href="tel:+33471406266">04&nbsp;71&nbsp;40&nbsp;62&nbsp;66</a>, 21&nbsp;rue du Calalet, 15240 Saignes, <a href="mailto:contact@sumene-artense.com">contact@sumene-artense.com</a>, ou la foire aux questions «&nbsp;gestion des déchets&nbsp;» sur <a href="https://www.sumene-artense.com/agir-pour-lenvironnement/gestion-des-dechets/planning-de-collecte/" rel="noopener">sumene-artense.com</a>.</p>
+
+- date: "2026-12-18"
+  type: info
+  theme: mairie
+  titre: "Urbanisme : le plan intercommunal (PLUi) est en vigueur"
+  resume: "Depuis le 18 décembre 2026, les demandes de permis et de certificats d'urbanisme sont étudiées selon le plan local d'urbanisme intercommunal. Elles se déposent toujours à la mairie."
+  source: "Sumène Artense communauté"
+  source_lien: "https://www.sumene-artense.com/vivre-habiter/urbanisme-droit-des-sols/plui-2/questions-frequentes-sur-le-plui/"
+  lien: "/mairie/#urbanisme"
+  lien_texte: "Vos démarches d'urbanisme"
+  texte: |
+    <p>Le conseil communautaire a approuvé le plan local d'urbanisme intercommunal (PLUi) le 10&nbsp;décembre&nbsp;2026, à Antignac. Il est entré en vigueur le vendredi <strong>18&nbsp;décembre&nbsp;2026</strong> et remplace les documents d'urbanisme des seize communes.</p>
+    <ul>
+      <li><strong>Où déposer une demande&nbsp;?</strong> Toujours à la mairie&nbsp;: permis de construire, d'aménager ou de démolir, déclaration préalable, certificat d'urbanisme. Le maire signe les autorisations.</li>
+      <li><strong>Mon terrain est-il constructible&nbsp;?</strong> La réponse est sur le <a href="https://www.geoportail-urbanisme.gouv.fr/" rel="noopener">Géoportail de l'urbanisme</a>. Le dossier se consulte aussi sur papier, à la mairie ou au siège de Sumène Artense communauté, à Saignes.</li>
+      <li><strong>Une question générale&nbsp;?</strong> <a href="mailto:plui@sumene-artense.com">plui@sumene-artense.com</a> ou <a href="tel:+33471406266">04&nbsp;71&nbsp;40&nbsp;62&nbsp;66</a>.</li>
+    </ul>
+    <p>Le délai de recours est de deux mois à compter de la publication de la délibération.</p>
+
+- date: "2026-12-15"
+  type: info
+  theme: mairie
+  titre: "Secrétariat de mairie fermé jusqu'au 5 janvier"
+  resume: "Le secrétariat est fermé du lundi 21 décembre au mardi 5 janvier inclus. Réouverture le jeudi 7 janvier, à 8 h 45."
+  fin: "2027-01-06"
+  lien: "/mairie/#contact"
+  lien_texte: "Contact et horaires de la mairie"
+  texte: |
+    <p>Le secrétariat de mairie sera fermé du lundi 21&nbsp;décembre au mardi 5&nbsp;janvier inclus.</p>
+
+- date: "2026-12-15"
+  type: info
+  theme: mairie
+  titre: "Recensement 2027 : l'agent recenseur passe dans toute la commune"
+  resume: "La population d'Antignac est recensée à partir du 21 janvier 2027. L'agent recenseur circule dès maintenant pour les préparatifs, avec une carte officielle."
+  fin: "2027-02-28"
+  lien: "https://www.le-recensement-et-moi.fr/"
+  lien_texte: "Le recensement expliqué par l'Insee"
+  texte: |
+    <p>La population d'Antignac sera recensée en&nbsp;2027. La période officielle s'ouvrira le <strong>21&nbsp;janvier</strong> et se terminera fin février.</p>
+    <p>Madame Stéphanie Haincaud sera l'agent recenseur pour Antignac et va bientôt circuler dans tous les lieux de la commune pour les préparatifs. Elle sera amenée ensuite à distribuer des documents. Elle sera munie d'une <strong>carte officielle</strong>. Nous vous remercions de lui réserver le meilleur accueil.</p>
+    <p>Pour toute information complémentaire, vous pourrez contacter le secrétaire général de mairie, qui est le coordonnateur local.</p>
+
+- date: "2026-12-15"
+  type: info
+  theme: mairie
+  titre: "À vendre : le camion-benne de la commune"
+  resume: "Renault B110 diesel de 1999, 215&nbsp;330 km, entretien et contrôle technique à jour. Prix de vente : 6 000 €."
+  texte: |
+    <p>La commune d'Antignac met en vente un camion-benne Renault&nbsp;B110 diesel de&nbsp;1999, avec 215&nbsp;330&nbsp;km. Entretien et contrôle technique à jour.</p>
+    <p>Prix de vente&nbsp;: <strong>6&nbsp;000&nbsp;€</strong>.</p>
+    <p>Renseignements auprès du secrétariat de mairie&nbsp;: <a href="tel:+33471402116">04&nbsp;71&nbsp;40&nbsp;21&nbsp;16</a>.</p>
+  photos:
+    - fichier: "camion-benne-profil.jpg"
+      alt: "Le camion-benne vu de profil, dans un pré : cabine blanche et benne basculante bleue."
+      largeur: 640
+      hauteur: 480
+    - fichier: "camion-benne-avant.jpg"
+      alt: "Le camion-benne vu de trois quarts avant : cabine blanche à bandes rouges et blanches, benne bleue."
+      largeur: 480
+      hauteur: 512
+
+- date: "2026-10-21"
+  type: info
+  theme: mairie
+  titre: "La page Facebook de la commune"
+  resume: "La commune publie aussi ses informations sur sa page Facebook officielle."
+  lien: "https://www.facebook.com/profile.php?id=61578523703987"
+  lien_texte: "La page Facebook de la commune"
+  texte: |
+    <p>En rappel, suite à de nouvelles demandes, voici le lien pour la page officielle Facebook de la commune&nbsp;: <a href="https://www.facebook.com/profile.php?id=61578523703987" rel="noopener">Facebook, commune d'Antignac</a>.</p>
+    <p>N'hésitez pas à vous y abonner pour recevoir les différentes informations communales.</p>
+
+- date: "2026-10-21"
+  type: info
+  theme: vie
+  titre: "« Los Abialaires » reçoit Félix Daval, son parrain"
+  resume: "La nouvelle association pour la langue et la culture occitanes a accueilli l'écrivain Félix Daval à Antignac, le jeudi 15 octobre."
+  lien: "/vie-locale/#associations"
+  lien_texte: "Les associations de la commune"
+  texte: |
+    <p>Antignac&nbsp;: l'association «&nbsp;Los&nbsp;Abialaires&nbsp;» reçoit Félix Daval, son parrain.</p>
+    <p>Le soleil et la douceur étaient au rendez-vous de ce jeudi 15&nbsp;octobre à Antignac, où la nouvelle association recevait son parrain. L'association, qui a pour but la sauvegarde, la promotion, le développement et la diffusion de la langue et de la culture occitanes, accueillait Félix Daval. Originaire du Carladès, l'écrivain occitan fut l'un des pionniers dans l'enseignement de la langue occitane au début des années&nbsp;70.</p>
+    <p>C'est autour d'un repas convivial, en présence de Jérôme Juillard, maire de la commune, que «&nbsp;Los&nbsp;Abialaires&nbsp;» ont pu échanger avec leur parrain. Deux fois par mois, l'association organise un atelier langue qui s'adresse à toutes les personnes souhaitant partager leur savoir et enrichir leurs connaissances.</p>
+    <p>Contact&nbsp;: <a href="mailto:losabialaires@gmail.com">losabialaires@gmail.com</a>.</p>
+
+- date: "2026-10-16"
+  type: info
+  theme: dechets
+  titre: "Collecte des ordures ménagères : le calendrier jusqu'au 31 décembre 2026"
+  resume: "Jusqu'à la fin de l'année 2026, la collecte a lieu un mercredi sur deux, les semaines impaires."
+  fin: "2026-12-31"
+  texte: |
+    <p>Calendrier de collecte des ordures ménagères, à compter du 1<sup>er</sup>&nbsp;juin&nbsp;2026, à Antignac&nbsp;:</p>
+    <ul>
+      <li>de juin à septembre, le vendredi, toutes les semaines&nbsp;;</li>
+      <li>du 1<sup>er</sup>&nbsp;octobre au 31&nbsp;mai, le mercredi, une semaine sur deux (semaines impaires en&nbsp;2026).</li>
+    </ul>
+    <p>Dernières collectes de l'année&nbsp;: les mercredis 2, 16 et 30&nbsp;décembre&nbsp;2026.</p>
+    <p>Le tri est obligatoire&nbsp;: les emballages en plastique et en métal, le papier et le verre se déposent dans les colonnes des points de collecte. Le compostage l'est aussi&nbsp;: Sumène Artense communauté propose des composteurs individuels à 10&nbsp;€ et des composteurs collectifs.</p>
+
+- date: "2026-06-03"
+  type: info
+  theme: vie
+  titre: "L'agenda des manifestations 2026"
+  resume: "Fêtes du four, fête patronale, thés dansants, marché de Noël : les rendez-vous des associations en 2026."
+  fin: "2026-12-20"
+  lien: "/vie-locale/#agenda"
+  lien_texte: "Les rendez-vous de l'année"
+  texte: |
+    <p>Voici l'agenda des manifestations, à conserver&nbsp;! Avec en plus la visite commentée de Salsignac, le 30&nbsp;juillet à 17&nbsp;h&nbsp;30.</p>
+    <table>
+      <caption>Les manifestations de 2026</caption>
+      <thead><tr><th scope="col">Date</th><th scope="col">Rendez-vous</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">13 juin</th><td>Fête du four de Salsignac (comité des fêtes)</td></tr>
+        <tr><th scope="row">19 juin</th><td>Fête des voisins (comité des fêtes et Ressourcerie)</td></tr>
+        <tr><th scope="row">20 juin</th><td>Assemblée générale de l'ASVA, au stade</td></tr>
+        <tr><th scope="row">27 juin</th><td>Fête du foot, à Vebret (ASVA)</td></tr>
+        <tr><th scope="row">28 juin</th><td>Thé dansant (club des aînés)</td></tr>
+        <tr><th scope="row">8 et 22 juillet</th><td>Nocturnes d'été de la Ressourcerie</td></tr>
+        <tr><th scope="row">1<sup>er</sup> week-end d'août</th><td>Fête patronale (comité des fêtes)</td></tr>
+        <tr><th scope="row">14 août</th><td>Marché de pays de Vebret (ASVA)</td></tr>
+        <tr><th scope="row">23 août</th><td>Fête du four de Sauronnet (comité des fêtes)</td></tr>
+        <tr><th scope="row">4 octobre</th><td>Thé dansant (club des aînés)</td></tr>
+        <tr><th scope="row">20 décembre</th><td>Marché de Noël (comité des fêtes) et thé dansant (club des aînés)</td></tr>
+      </tbody>
+    </table>
+
+- date: "2026-02-10"
+  type: info
+  theme: mairie
+  titre: "Infos pratiques de la mairie"
+  resume: "L'adresse, le téléphone, le courriel et les horaires d'ouverture de la mairie."
+  lien: "/mairie/#contact"
+  lien_texte: "Contact et horaires de la mairie"
+  texte: |
+    <p>Mairie d'Antignac, 19&nbsp;rue Paul-Antoine-Mirande, 15240 Antignac. Téléphone&nbsp;: <a href="tel:+33471402116">04&nbsp;71&nbsp;40&nbsp;21&nbsp;16</a>. Courriel&nbsp;: <a href="mailto:mairie.antignac@orange.fr">mairie.antignac@orange.fr</a>. Site internet&nbsp;: <a href="https://www.mairie-antignac.fr" rel="noopener">mairie-antignac.fr</a>.</p>
+    <ul>
+      <li>Lundi&nbsp;: 8&nbsp;h&nbsp;45&nbsp;–&nbsp;12&nbsp;h&nbsp;15 et 13&nbsp;h&nbsp;45&nbsp;–&nbsp;17&nbsp;h&nbsp;30</li>
+      <li>Mardi&nbsp;: 8&nbsp;h&nbsp;45&nbsp;–&nbsp;12&nbsp;h&nbsp;15 et 14&nbsp;h&nbsp;–&nbsp;17&nbsp;h</li>
+      <li>Jeudi et vendredi&nbsp;: 8&nbsp;h&nbsp;45&nbsp;–&nbsp;12&nbsp;h&nbsp;15</li>
+    </ul>

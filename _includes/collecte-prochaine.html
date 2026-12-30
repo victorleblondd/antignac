@@ -1,0 +1,19 @@
+{%- comment -%}
+  La prochaine collecte des ordures ménagères (dates : _data/collecte.yml).
+  Sans JavaScript, c'est la première date à venir au moment de la publication du site ;
+  le script du site affiche la bonne date chaque jour (date de Paris).
+{%- endcomment -%}
+{%- assign aujourdhui = site.time | date: "%Y-%m-%d" -%}
+{%- assign _p1 = nil -%}{%- assign _p2 = nil -%}{%- assign _p3 = nil -%}
+{%- for d in site.data.collecte.dates -%}
+{%- if d >= aujourdhui -%}
+{%- if _p1 == nil -%}{%- assign _p1 = d -%}{%- elsif _p2 == nil -%}{%- assign _p2 = d -%}{%- elsif _p3 == nil -%}{%- assign _p3 = d -%}{%- break -%}{%- endif -%}
+{%- endif -%}
+{%- endfor -%}
+<section class="carte carte-collecte" aria-labelledby="titre-collecte-prochaine" data-collecte="{{ site.data.collecte.dates | join: ',' }}">
+  <h2 id="titre-collecte-prochaine" class="collecte-titre">{% include icone.html nom="camion" %}<span>Prochaine collecte des ordures ménagères</span></h2>
+  <p class="collecte-date" data-collecte-date>{% if _p1 %}{% include date-fr.html date=_p1 jour=true sans_annee=true %}{% else %}Calendrier à venir{% endif %}</p>
+  <p class="collecte-delai" data-collecte-delai hidden></p>
+  <p class="collecte-suite" data-collecte-suite>{% if _p2 %}Ensuite&nbsp;: {% include date-fr.html date=_p2 jour=true sans_annee=true %}{% if _p3 %}, puis {% include date-fr.html date=_p3 jour=true sans_annee=true %}{% endif %}. {% endif %}Sortez la poubelle la veille.</p>
+  <p>{% include lien.html url="/vie-pratique/#collecte" texte="Toutes les dates de l'année" %}</p>
+</section>

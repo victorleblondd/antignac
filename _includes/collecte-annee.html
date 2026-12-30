@@ -1,0 +1,28 @@
+{%- comment -%}
+  Toutes les collectes de l'année, mois par mois (dates : _data/collecte.yml).
+  Le script du site barre les dates passées et met en couleur la prochaine (date de Paris).
+{%- endcomment -%}
+{%- assign c = site.data.collecte -%}
+{%- assign _mois = "janvier,février,mars,avril,mai,juin,juillet,août,septembre,octobre,novembre,décembre" | split: "," -%}
+{%- assign _jours = "dimanche,lundi,mardi,mercredi,jeudi,vendredi,samedi" | split: "," -%}
+<ul class="collecte-periodes">
+  {%- for p in c.periodes %}
+  <li><strong>{% include typo.html texte=p.quand %}</strong> {% include typo.html texte=p.rythme %}</li>
+  {%- endfor %}
+</ul>
+<ol class="collecte-annee" data-collecte-annee>
+  {%- for nom in _mois -%}
+  {%- assign numero = forloop.index | prepend: "0" | slice: -2, 2 -%}
+  {%- capture prefixe -%}{{ c.annee }}-{{ numero }}-{%- endcapture %}
+  <li class="collecte-mois">
+    <h4>{{ nom }}</h4>
+    <ul>
+      {%- for d in c.dates -%}{%- if d contains prefixe -%}
+      {%- assign _w = d | date: "%w" | plus: 0 -%}
+      {%- assign _d = d | date: "%-d" %}
+      <li data-jour-collecte="{{ d }}"><time datetime="{{ d }}"><span aria-hidden="true">{{ _jours[_w] | slice: 0, 3 }}.</span><span class="visuellement-cache">{{ _jours[_w] }}</span> {% if _d == "1" %}1<sup>er</sup>{% else %}{{ _d }}{% endif %}</time></li>
+      {%- endif -%}{%- endfor %}
+    </ul>
+  </li>
+  {%- endfor %}
+</ol>

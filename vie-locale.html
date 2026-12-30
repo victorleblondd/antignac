@@ -1,0 +1,166 @@
+---
+title: "Vie locale"
+permalink: /vie-locale/
+chapo: "Les rendez-vous, le marché du dimanche, les commerces et les artisans d'art, une douzaine d'associations et la salle polyvalente."
+description: "Vie locale à Antignac : agenda, marché, boulangerie, auberge, Ressourcerie, artisans d'art, entreprises, associations et location de la salle polyvalente."
+---
+{%- assign m = site.data.mairie -%}
+<nav class="sommaire" aria-label="Sur cette page">
+  <ul>
+    <li><a href="#agenda">Rendez-vous</a></li>
+    <li><a href="#marche">Marché</a></li>
+    <li><a href="#commerces">Commerces et artisans d'art</a></li>
+    <li><a href="#entreprises">Entreprises</a></li>
+    <li><a href="#associations">Associations</a></li>
+    <li><a href="#salle">Salle polyvalente</a></li>
+  </ul>
+</nav>
+
+<section class="bloc" id="agenda" aria-labelledby="titre-agenda">
+  <h2 id="titre-agenda" class="titre-decore">Les prochains rendez-vous</h2>
+  <p class="bloc-intro">Vous organisez un événement à Antignac&nbsp;? Faites-le savoir à la mairie.</p>
+  {% include agenda.html %}
+  <h3 class="bloc-suite">L'année à Antignac</h3>
+  <ol class="frise">
+    <li>
+      <p class="frise-date">Juin</p>
+      <h4>Autour du four de Salsignac</h4>
+      <p>La fête du four, puis la fête des voisins avec la Ressourcerie. Le club des aînés donne un thé dansant.</p>
+    </li>
+    <li>
+      <p class="frise-date">Juillet</p>
+      <h4>Les soirs d'été</h4>
+      <p>Les nocturnes de la Ressourcerie et la visite commentée de Salsignac.</p>
+    </li>
+    <li>
+      <p class="frise-date">Août</p>
+      <h4>La fête patronale</h4>
+      <p>Le premier week-end du mois. Fin août, c'est au tour du four de Sauronnet.</p>
+    </li>
+    <li>
+      <p class="frise-date">D'octobre à décembre</p>
+      <h4>Thés dansants et marché de Noël</h4>
+      <p>Deux thés dansants, en octobre et en décembre, et le marché de Noël, juste avant les fêtes.</p>
+    </li>
+  </ol>
+  <p class="note">D'après le programme de 2026, publié par la mairie. Les dates de 2027 seront ajoutées ici dès leur annonce.</p>
+</section>
+
+<section class="bloc" id="marche" aria-labelledby="titre-marche">
+  <h2 id="titre-marche" class="titre-decore">Le marché du dimanche</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>Toute l'année, <strong>un dimanche sur deux, les semaines paires, de 8&nbsp;h à 13&nbsp;h</strong>, les producteurs s'installent dans le bourg, près de la fontaine&nbsp;: viande, charcuterie, cantal, fromages de chèvre, légumes, pain, bière artisanale, biscuits…</p>
+      <p>Ces dimanches-là, la Ressourcerie ouvre aussi ses portes, de 9&nbsp;h à 12&nbsp;h.</p>
+    </div>
+    <div class="panneau panneau--accent">
+      <h3>Début 2027, vérifiez la date</h3>
+      <p>L'année 2026 compte 53&nbsp;semaines&nbsp;: le rythme d'un dimanche sur deux et celui des semaines paires ne tombent plus ensemble. La mairie vous indique le premier marché de janvier, au <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="commerces" aria-labelledby="titre-commerces">
+  <h2 id="titre-commerces" class="titre-decore">Commerces et artisans d'art</h2>
+  <div class="grille-3 liste-commerces">
+    {%- for c in site.data.commerces %}
+    <article class="panneau commerce"{% if c.ancre %} id="{{ c.ancre }}"{% endif %}>
+      <p class="surtitre">{{ c.type }}</p>
+      <h3>{{ c.nom | escape }}</h3>
+      {%- if c.adresse or c.telephone %}
+      <p>{% if c.adresse %}{{ c.adresse }}{% endif %}{% if c.adresse and c.telephone %}<br>{% endif %}{% if c.telephone %}<a href="tel:+33{{ c.telephone | remove: ' ' | slice: 1, 9 }}">{{ c.telephone | replace: " ", "&nbsp;" }}</a>{% endif %}</p>
+      {%- endif %}
+      {%- if c.horaires %}
+      {%- capture horaires %}{{ c.horaires }}.{% endcapture %}
+      <p>{% include typo.html texte=horaires %}</p>
+      {%- endif %}
+      {%- if c.detail %}
+      <p>{% include typo.html texte=c.detail %}</p>
+      {%- endif %}
+      {%- if c.site %}
+      <p><a href="{{ c.site }}" rel="noopener">{{ c.site | remove: "https://" | remove: "www." }}</a></p>
+      {%- endif %}
+    </article>
+    {%- endfor %}
+  </div>
+  <p class="note bloc-suite">Les horaires peuvent changer&nbsp;: en cas de doute, appelez. La <a href="{{ '/decouvrir/' | relative_url }}#visites">Maison de la minéralogie</a> est sur la page Découvrir&nbsp;; le <a href="{{ '/vie-pratique/' | relative_url }}#transport">taxi</a>, sur la page Vie pratique.</p>
+</section>
+
+<section class="bloc" id="entreprises" aria-labelledby="titre-entreprises">
+  <h2 id="titre-entreprises" class="titre-decore">Artisans et entreprises</h2>
+  <div class="panneau">
+    <ul class="liste-simple">
+      <li><strong>Champs Énergies</strong>, rue du Vignonnet&nbsp;: chauffage et plomberie. <a href="tel:+33471787192">04&nbsp;71&nbsp;78&nbsp;71&nbsp;92</a></li>
+      <li><strong>Clément Sabourin</strong>, 13 rue Jacques-de-Chabannes&nbsp;: carrelage. <a href="tel:+33616869659">06&nbsp;16&nbsp;86&nbsp;96&nbsp;59</a></li>
+      <li><strong>Veschambre Philippe</strong>, Le Beix&nbsp;: plâtrerie, peinture, revêtements de sols et de murs, menuiserie. <a href="tel:+33471402464">04&nbsp;71&nbsp;40&nbsp;24&nbsp;64</a></li>
+      <li><strong>Entreprise Vechambre</strong>, le bourg&nbsp;: bois de chauffage, piquets de clôture, granulés de bois. <a href="tel:+33685449172">06&nbsp;85&nbsp;44&nbsp;91&nbsp;72</a></li>
+    </ul>
+    <p class="note">Liste publiée par la mairie. Vous exercez une activité à Antignac et souhaitez y figurer&nbsp;? Contactez la mairie, au <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a>.</p>
+  </div>
+</section>
+
+<section class="bloc" id="associations" aria-labelledby="titre-associations">
+  <h2 id="titre-associations" class="titre-decore">Les associations</h2>
+  <div class="grille-3">
+    <div class="panneau">
+      <h3>Fêtes et rencontres</h3>
+      <ul class="liste-simple">
+        <li><strong>Comité des fêtes</strong>&nbsp;: les fêtes du four, la fête patronale, le marché de Noël</li>
+        <li><strong>Les Colchiques de l'Aguirou</strong>&nbsp;: le club des aînés et ses thés dansants</li>
+        <li><strong>La Soie au fil de la Sumène</strong>&nbsp;: l'animation et les rencontres au village</li>
+        <li><strong>Les Résiliens</strong>&nbsp;: le partage des savoirs et le lien entre les générations</li>
+        <li><strong>ASVA</strong>&nbsp;: le football, avec Vebret</li>
+        <li><strong>ACCA</strong>&nbsp;: la chasse communale</li>
+      </ul>
+    </div>
+    <div class="panneau">
+      <h3>Culture et patrimoine</h3>
+      <ul class="liste-simple">
+        <li><strong>Les Amis de la chapelle du Roc</strong>&nbsp;: la restauration du Roc-Vignonnet</li>
+        <li><strong>GRHAVS</strong>&nbsp;: l'histoire et l'archéologie de la vallée de la Sumène</li>
+        <li><strong>L'Association du Massif central minéral</strong>&nbsp;: la Maison de la minéralogie</li>
+        <li><strong>Le Temps du Frêne</strong>&nbsp;: la musique enregistrée et les artistes</li>
+        <li><strong>La Ressourcerie Terre d'éco</strong>&nbsp;: le réemploi et la sensibilisation à l'environnement</li>
+      </ul>
+    </div>
+    <div class="panneau panneau--accent">
+      <p class="surtitre" lang="oc">Per tornar faire viure la nòstra lenga occitana</p>
+      <h3>Los Abialaires</h3>
+      <p>«&nbsp;Pour faire revivre notre langue occitane&nbsp;»&nbsp;: créée en&nbsp;2026, l'association tient un atelier de langue deux fois par mois, le mardi des semaines impaires. Il s'adresse à tous ceux qui veulent partager leur savoir ou enrichir leurs connaissances.</p>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="email" %}<a href="mailto:losabialaires@gmail.com">losabialaires@<wbr>gmail.com</a></p>
+      </div>
+      <p>{% include lien.html url="/infos-alertes/#2026-10-21-los-abialaires-recoit-felix-daval-son-parrain" texte="La visite de Félix Daval, son parrain" %}</p>
+    </div>
+  </div>
+  <div class="panneau panneau--info bloc-suite">
+    <h3>Contacter une association</h3>
+    <p>La mairie transmet leurs coordonnées, au <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a> ou à <a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a>. Celles qui souhaitent présenter leurs activités sur ce site peuvent s'adresser à la mairie.</p>
+  </div>
+</section>
+
+<section class="bloc" id="salle" aria-labelledby="titre-salle">
+  <h2 id="titre-salle" class="titre-decore">La salle polyvalente</h2>
+  <div class="grille-asymetrique">
+    <div class="panneau">
+      <div class="tableau-defilant">
+        <table>
+          <caption class="visuellement-cache">Tarifs de location de la salle polyvalente</caption>
+          <thead><tr><th scope="col">La salle entière</th><th scope="col">Été</th><th scope="col">Hiver</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Tarif général</th><td>180&nbsp;€</td><td>280&nbsp;€</td></tr>
+            <tr><th scope="row">Association d'Antignac, à partir de la 5<sup>e</sup> utilisation</th><td>120&nbsp;€</td><td>150&nbsp;€</td></tr>
+            <tr><th scope="row">Association extérieure ou comité d'entreprise, à partir de la 5<sup>e</sup> utilisation</th><td>200&nbsp;€</td><td>250&nbsp;€</td></tr>
+            <tr><th scope="row">Vente ou animation, commerçant d'Antignac</th><td>120&nbsp;€</td><td>150&nbsp;€</td></tr>
+            <tr><th scope="row">Vente, commerçant extérieur</th><td>300&nbsp;€</td><td>350&nbsp;€</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Tarifs publiés sur le site actuel de la commune.</p>
+    </div>
+    <div>
+      <p>La salle est rue Claude-Favory, dans le bourg. Pour la réserver, demandez les disponibilités à la mairie, au <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a> ou à <a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a>.</p>
+      <p>Prévoyez une caution de <strong>500&nbsp;€</strong> et une attestation d'assurance.</p>
+    </div>
+  </div>
+</section>

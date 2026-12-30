@@ -1,0 +1,70 @@
+---
+title: "Mentions légales"
+permalink: /mentions-legales/
+description: "Mentions légales, sources, crédits, données personnelles et accessibilité du site proposé pour la commune d'Antignac."
+---
+{%- assign m = site.data.mairie -%}
+<div class="texte-legal">
+  <section class="bloc" aria-labelledby="titre-editeur">
+    <h2 id="titre-editeur">Éditeur du site</h2>
+    {%- if site.proposition %}
+    <p>Ce site est une <strong>proposition de nouveau site</strong> pour la commune d'Antignac, présentée à la mairie. Il n'est pas, à ce stade, le site officiel de la commune&nbsp;: celui-ci reste <a href="{{ site.site_officiel_actuel }}">mairie-antignac.fr</a>.</p>
+    <p>Auteur de la proposition et directeur de la publication&nbsp;: Victor Leblond.</p>
+    <p>Pour toute démarche, adressez-vous à la mairie d'Antignac&nbsp;: {{ m.adresse_ligne1 }}, {{ m.adresse_ligne2 }} · téléphone&nbsp;: <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a> · courriel&nbsp;: <a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a>.</p>
+    {%- else %}
+    <p>Commune d'Antignac<br>{{ m.nom }}, {{ m.adresse_ligne1 }}, {{ m.adresse_ligne2 }}<br>Téléphone&nbsp;: <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a> · Courriel&nbsp;: <a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a></p>
+    <p>Directeur de la publication&nbsp;: Victor Leblond.</p>
+    {%- endif %}
+  </section>
+
+  <section class="bloc" aria-labelledby="titre-hebergement">
+    <h2 id="titre-hebergement">Hébergement</h2>
+    <p>GitHub, Inc. (service GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA&nbsp;94107, États-Unis.</p>
+  </section>
+
+  <section class="bloc" aria-labelledby="titre-sources">
+    <h2 id="titre-sources">Sources des contenus</h2>
+    <p>Informations relevées le 30&nbsp;décembre&nbsp;2026.</p>
+    <ul>
+      <li>La mairie d'Antignac&nbsp;: ses avis, son bulletin «&nbsp;Antignac-infos&nbsp;» n°&nbsp;18 (septembre&nbsp;2026), les procès-verbaux du conseil municipal et le site actuel de la commune (<a href="{{ site.site_officiel_actuel }}">mairie-antignac.fr</a>), pour les avis, les élus, les séances, les projets, les services, les entreprises, les associations, la salle polyvalente et le patrimoine&nbsp;; l'annuaire de l'administration Service-Public, pour la mairie, France services et la gendarmerie.</li>
+      <li>Sumène Artense communauté, pour la collecte et les déchets, le PLUi, l'assainissement, le transport scolaire et solidaire, l'enfance, la santé et le portage de repas&nbsp;; l'office de tourisme de Sumène Artense, pour les randonnées, les visites, le marché, les artisans d'art et les hébergements.</li>
+      <li>La Région Auvergne-Rhône-Alpes, pour les horaires et les tarifs de la ligne C31&nbsp;; la base nationale des défibrillateurs (GéoDAE)&nbsp;; l'association Accès Santé Nord Cantal et Santé.fr, pour les soignants&nbsp;; l'annuaire de l'éducation, pour l'école et le collège&nbsp;; la préfecture du Cantal, pour les équipements d'hiver&nbsp;; VigiEau, pour la sécheresse.</li>
+      <li>Le Répertoire national des élus (ministère de l'Intérieur) et la base nationale des intercommunalités (Banatic)&nbsp;; le Journal officiel, pour les associations&nbsp;; l'Insee, pour la population (285&nbsp;habitants, population municipale 2025) et les dates du recensement&nbsp;; l'IGN et la Base adresse nationale, pour les altitudes, les communes voisines et les lieux-dits.</li>
+      <li>Le ministère de la Culture, pour le patrimoine&nbsp;: notices <a href="https://pop.culture.gouv.fr/notice/merimee/PA00093440" rel="noopener">PA00093440</a> (Roc-Vignonnet), <a href="https://pop.culture.gouv.fr/notice/merimee/PA00093441" rel="noopener">PA00093441</a> (Saint-Pierre), <a href="https://pop.culture.gouv.fr/notice/merimee/PA00093442" rel="noopener">PA00093442</a> (Salsignac) et <a href="https://pop.culture.gouv.fr/notice/merimee/IA15000011" rel="noopener">IA15000011</a> (viaduc). Le dessin du viaduc a été réalisé pour ce site, d'après les mesures de cette notice.</li>
+    </ul>
+  </section>
+
+  <section class="bloc" aria-labelledby="titre-credits">
+    <h2 id="titre-credits">Crédits</h2>
+    <p>Les photographies viennent de Wikimedia Commons, sous licence libre. Elles ont été réduites, et parfois rognées.</p>
+    <ul>
+      <li>Tournasol7, 26&nbsp;mai&nbsp;2024, licence <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" rel="noopener">CC BY&nbsp;4.0</a>&nbsp;: <a href="https://commons.wikimedia.org/wiki/File:View_of_Antignac_(1).jpg" rel="noopener">le bourg dans la vallée</a>, <a href="https://commons.wikimedia.org/wiki/File:Town_hall_of_Antignac_Cantal_(1).jpg" rel="noopener">la mairie</a>, <a href="https://commons.wikimedia.org/wiki/File:Sumene_river_in_Antignac_(1).jpg" rel="noopener">la Sumène</a>, <a href="https://commons.wikimedia.org/wiki/File:Hiking_path_in_Antignac_(1).jpg" rel="noopener">le chemin creux</a>.</li>
+      <li>Père Igor, 26&nbsp;juin&nbsp;2014, licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" rel="noopener">CC BY-SA&nbsp;4.0</a>&nbsp;: <a href="https://commons.wikimedia.org/wiki/File:Antignac_(15)_village.JPG" rel="noopener">l'église au bout de la rue</a>, <a href="https://commons.wikimedia.org/wiki/File:Antignac_(15)_ND_du_Roc-Vignonnet.JPG" rel="noopener">la chapelle sur son rocher</a>, <a href="https://commons.wikimedia.org/wiki/File:Antignac_(15)_maison_Renaissance.JPG" rel="noopener">la maison Renaissance</a> (rognée).</li>
+      <li>André Knoerr, 1<sup>er</sup>&nbsp;juin&nbsp;2009, licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" rel="noopener">CC BY-SA&nbsp;4.0</a>&nbsp;: <a href="https://commons.wikimedia.org/wiki/File:Viaduc_de_Salsignac_(Cantal).jpg" rel="noopener">l'autorail sur le viaduc de Salsignac</a>.</li>
+      <li>Antinhactrobador, 19&nbsp;février&nbsp;2009, licence <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.fr" rel="noopener">CC BY-SA&nbsp;3.0</a>&nbsp;: <a href="https://commons.wikimedia.org/wiki/File:Antignac_eglise_de_vignonnet.jpg" rel="noopener">la chapelle du Roc-Vignonnet</a>.</li>
+      <li>OliBac, 19&nbsp;juillet&nbsp;2010, licence <a href="https://creativecommons.org/licenses/by/3.0/deed.fr" rel="noopener">CC BY&nbsp;3.0</a>&nbsp;: <a href="https://commons.wikimedia.org/wiki/File:Antignac_eglise_Saint-Victor.jpg" rel="noopener">l'église Saint-Pierre</a>.</li>
+      <li>EmDee, 2006, licence <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.fr" rel="noopener">CC BY-SA&nbsp;3.0</a>&nbsp;: <a href="https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Ferr%C3%A9ol_de_Salsignac_1.jpg" rel="noopener">l'église de Salsignac</a>.</li>
+    </ul>
+    <p>Photos du camion-benne (Infos &amp; Alertes)&nbsp;: mairie d'Antignac. La plaque d'immatriculation a été rendue illisible.</p>
+    <p>Blason du Cantal&nbsp;: dessin de Gretaz et contributeurs, <a href="https://commons.wikimedia.org/wiki/File:Blason_d%C3%A9partement_fr_Cantal.svg" rel="noopener">Wikimedia Commons</a>, licence <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.fr" rel="noopener">CC BY-SA&nbsp;3.0</a>, image adaptée.</p>
+  </section>
+
+  <section class="bloc" id="donnees" aria-labelledby="titre-donnees">
+    <h2 id="titre-donnees">Données personnelles</h2>
+    <p>Ce site ne comporte ni formulaire, ni cookie, ni outil de mesure d'audience. L'hébergeur peut enregistrer des données techniques de connexion, comme l'adresse IP, pour assurer la sécurité du service.</p>
+    <p>Pour toute question, contactez la mairie.</p>
+  </section>
+
+  <section class="bloc" id="accessibilite" aria-labelledby="titre-accessibilite">
+    <h2 id="titre-accessibilite">Accessibilité</h2>
+    {%- if site.proposition %}
+    <p>Une fois adopté par la commune, ce site devra être rendu accessible, conformément à l'article&nbsp;47 de la loi n°&nbsp;2005-102 du 11&nbsp;février&nbsp;2005.</p>
+    {%- else %}
+    <p>La commune d'Antignac s'engage à rendre son site accessible, conformément à l'article&nbsp;47 de la loi n°&nbsp;2005-102 du 11&nbsp;février&nbsp;2005.</p>
+    {%- endif %}
+    <p><strong>État de conformité&nbsp;: non conforme.</strong> Aucun audit de conformité au référentiel général d'amélioration de l'accessibilité (RGAA) n'a encore été réalisé.</p>
+    <p>Les avis et les documents officiels sont donnés en texte, sur les pages <a href="{{ '/infos-alertes/' | relative_url }}">Infos &amp; Alertes</a> et <a href="{{ '/affichage-legal/' | relative_url }}">Affichage légal</a>. La délibération sur le PLUi, un document numérisé de six pages, y est résumée.</p>
+    <p>Si vous n'arrivez pas à accéder à un contenu, contactez la mairie au <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a> ou à <a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a>&nbsp;: il vous sera transmis sous une autre forme.</p>
+    <p>Si vous n'obtenez pas de réponse satisfaisante, vous pouvez saisir le <a href="https://www.defenseurdesdroits.fr" rel="noopener">Défenseur des droits</a>.</p>
+  </section>
+</div>

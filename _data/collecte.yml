@@ -1,0 +1,60 @@
+# =====================================================================
+#  COLLECTE DES ORDURES MÉNAGÈRES
+#  L'accueil affiche la prochaine collecte ; la page Vie pratique, toutes les dates de l'année.
+#  Les dates passées sont repérées toutes seules (date de Paris).
+#
+#  Pour l'année suivante : remplacer « annee », « pdf », « periodes » et la liste « dates »
+#  (format AAAA-MM-JJ, dans l'ordre). Le jour de la semaine s'affiche tout seul.
+#
+#  Source : calendrier 2027 d'Antignac, Sumène Artense communauté (publié par la mairie le
+#  18 décembre 2026). Les 35 dates ont été comparées à la règle : mercredi des semaines paires du
+#  1er janvier au 28 mai et du 4 octobre au 31 décembre, vendredi chaque semaine du 29 mai au 3 octobre.
+# =====================================================================
+
+annee: 2027
+pdf: "2026-12-18-calendrier-collecte-2027.pdf"
+
+periodes:
+  - quand: "Du 1er janvier au 28 mai"
+    rythme: "un mercredi sur deux (semaines paires)"
+  - quand: "Du 29 mai au 3 octobre"
+    rythme: "tous les vendredis"
+  - quand: "Du 4 octobre au 31 décembre"
+    rythme: "un mercredi sur deux (semaines paires)"
+
+dates:
+  - "2027-01-13"
+  - "2027-01-27"
+  - "2027-02-10"
+  - "2027-02-24"
+  - "2027-03-10"
+  - "2027-03-24"
+  - "2027-04-07"
+  - "2027-04-21"
+  - "2027-05-05"
+  - "2027-05-19"
+  - "2027-06-04"
+  - "2027-06-11"
+  - "2027-06-18"
+  - "2027-06-25"
+  - "2027-07-02"
+  - "2027-07-09"
+  - "2027-07-16"
+  - "2027-07-23"
+  - "2027-07-30"
+  - "2027-08-06"
+  - "2027-08-13"
+  - "2027-08-20"
+  - "2027-08-27"
+  - "2027-09-03"
+  - "2027-09-10"
+  - "2027-09-17"
+  - "2027-09-24"
+  - "2027-10-01"
+  - "2027-10-06"
+  - "2027-10-20"
+  - "2027-11-03"
+  - "2027-11-17"
+  - "2027-12-01"
+  - "2027-12-15"
+  - "2027-12-29"

@@ -1,0 +1,99 @@
+# Conseil municipal élu le 15 mars 2026 (onze conseillers).
+# Sources : le bulletin municipal « Antignac-infos » n° 18 (septembre 2026), les procès-verbaux publiés
+# par la mairie et le Répertoire national des élus (ministère de l'Intérieur, consulté le 30 décembre 2026).
+# Marie-Agnès Bremont et Robin Fialip siègent depuis 2026 à la place de deux conseillères démissionnaires,
+# que le Répertoire national des élus cite encore.
+
+election: "15 mars 2026"
+installation: "20 mars 2026"
+
+maire:
+  nom: "Jérôme Juillard"
+  fonction: "Maire"
+
+adjoints:
+  - nom: "Laurent Trochon"
+    fonction: "1er adjoint"
+  - nom: "Gwendoline O'Connor"
+    fonction: "2e adjointe"
+  - nom: "André Rodde"
+    fonction: "3e adjoint"
+
+# Ordre alphabétique
+conseillers:
+  - nom: "Marie-Agnès Bremont"
+  - nom: "Robin Fialip"
+  - nom: "Jean-Louis Guittard"
+  - nom: "Jean-Yves Marquet"
+  - nom: "Bernadette Quesney"
+  - nom: "Georges Raynal"
+  - nom: "Camille Robert"
+
+# Les huit commissions du conseil municipal (séance du 13 avril 2026)
+commissions:
+  - "Culture, patrimoine, tourisme et communication"
+  - "Lien social et solidarité"
+  - "Développement économique"
+  - "Urbanisme, travaux et voirie"
+  - "Vie associative et animation"
+  - "Eau et assainissement"
+  - "Environnement et biodiversité"
+  - "Aménagement du quartier Claude-Favory"
+
+# Les représentants de la commune (séances du 20 mars et du 13 avril 2026)
+representants:
+  - organisme: "Sumène Artense communauté"
+    elus: "Jérôme Juillard ; suppléant, Laurent Trochon"
+  - organisme: "Syndicat des eaux du Font Marilhou"
+    elus: "Laurent Trochon et Jérôme Juillard"
+  - organisme: "Syndicat départemental d'énergies"
+    elus: "André Rodde et Georges Raynal"
+  - organisme: "Parc naturel régional des Volcans d'Auvergne"
+    elus: "Laurent Trochon et Jean-Louis Guittard"
+  - organisme: "Cantal Ingénierie et Territoires"
+    elus: "André Rodde et Jérôme Juillard"
+  - organisme: "Conseil d'école de Vebret"
+    elus: "Gwendoline O'Connor"
+  - organisme: "Radio Bort Artense"
+    elus: "Jean-Louis Guittard"
+  - organisme: "Correspondant défense"
+    elus: "Laurent Trochon"
+
+# Les séances du conseil municipal élu en mars 2026 (la plus récente en haut), d'après les procès-verbaux
+# publiés par la mairie. Les points qui concernent une situation individuelle (un agent, un habitant)
+# ne sont pas repris.
+#
+# Modèle :
+#   - date: "AAAA-MM-JJ"
+#     quand: "Vendredi 15 janvier 2027 à 18 h"
+#     ordre_du_jour:
+#       - "Premier point"
+#       - "Deuxième point"
+seances:
+  - date: "2026-09-28"
+    quand: "Lundi 28 septembre 2026 à 18 h"
+    ordre_du_jour:
+      - "Eau potable et suivi du plan communal de sauvegarde"
+      - "Décisions prises par le maire : tables de pique-nique, zone 30, brumisateurs, débroussailleuse"
+      - "Décisions modificatives du budget"
+      - "Statuts de la communauté de communes"
+      - "Auberge de la Sumène : mobilier du bar"
+      - "Achat d'un camion-benne d'occasion et vente de l'ancien"
+  - date: "2026-06-05"
+    quand: "Vendredi 5 juin 2026 à 18 h"
+    ordre_du_jour:
+      - "Désignation des délégués de la commune pour les élections sénatoriales du 27 septembre 2026"
+  - date: "2026-04-13"
+    quand: "Lundi 13 avril 2026 à 18 h"
+    ordre_du_jour:
+      - "Suppression du centre communal d'action sociale : la commune reprend ses missions"
+      - "Décision modificative du budget"
+      - "Création des commissions et désignation du correspondant défense"
+      - "Subventions 2026 : comité des fêtes, Terre d'Eco, ASVA, parents d'élèves de Vebret, donneurs de sang, amicale des pompiers de Saint-Étienne-de-Chomeil"
+  - date: "2026-03-20"
+    quand: "Vendredi 20 mars 2026 à 18 h"
+    ordre_du_jour:
+      - "Élection du maire, puis des trois adjoints"
+      - "Indemnités des adjoints et délégations données au maire"
+      - "Désignation des représentants de la commune dans les syndicats et les organismes"
+      - "Mise à jour du plan communal de sauvegarde"

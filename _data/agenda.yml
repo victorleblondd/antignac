@@ -1,0 +1,39 @@
+# =====================================================================
+#  AGENDA : LES PROCHAINS RENDEZ-VOUS
+#  Dans l'ordre chronologique (le plus proche en haut).
+#  Un rendez-vous disparaît tout seul du site le lendemain de son dernier jour.
+#
+#  - date: "AAAA-MM-JJ"          premier jour
+#    fin: "AAAA-MM-JJ"           facultatif : dernier jour (si plusieurs jours)
+#    quand: "Samedi 17 octobre"  la date, telle qu'elle s'affiche
+#    heure: "14 h"               facultatif
+#    titre: "Nom du rendez-vous"
+#    detail: "Une phrase."       facultatif
+#    lieu: "Place de l'Église"   facultatif
+#    lien: "/vie-locale/"        facultatif : page du site qui en parle
+#
+#  Quand il n'y a plus aucun rendez-vous, remplacer toute la liste par une ligne :  []
+# =====================================================================
+
+- date: "2027-01-21"
+  fin: "2027-02-20"
+  quand: "Du 21 janvier au 20 février"
+  titre: "Recensement de la population"
+  detail: "L'agent recenseur, muni d'une carte officielle, passe chez tous les habitants."
+  lien: "/infos-alertes/#2026-12-15-recensement-2027-l-agent-recenseur-passe-dans-toute-la-commune"
+
+- date: "2027-01-26"
+  fin: "2027-01-29"
+  quand: "Du 26 au 29 janvier"
+  titre: "Accueil de loisirs : inscriptions pour les vacances de février"
+  detail: "Priorité aux familles de Sumène Artense. L'accueil des 3 à 11 ans ouvre du 15 au 26 février."
+  lieu: "Pôle enfance jeunesse, Ydes"
+  lien: "/vie-pratique/#ecole"
+
+- date: "2027-06-01"
+  fin: "2027-09-30"
+  quand: "Du 1er juin au 30 septembre"
+  titre: "La Maison de la minéralogie rouvre pour l'été"
+  detail: "Du mardi au vendredi, 13 h – 19 h. Le reste de l'année, sur rendez-vous."
+  lieu: "2 rue du Vignonnet"
+  lien: "/decouvrir/#visites"

@@ -1,0 +1,129 @@
+---
+title: "Le conseil municipal"
+permalink: /conseil-municipal/
+chapo: "Onze élus au service de la commune depuis mars 2026&nbsp;: le maire, ses trois adjoints et sept conseillers municipaux."
+description: "Le conseil municipal d'Antignac : le maire Jérôme Juillard, les trois adjoints et les sept conseillers, les huit commissions, les séances du conseil, les projets et les groupements dont la commune est membre."
+---
+{%- assign e = site.data.elus -%}
+{%- assign m = site.data.mairie -%}
+<section class="bloc" aria-labelledby="titre-maire">
+  <h2 id="titre-maire" class="titre-decore">Le maire et les adjoints</h2>
+  <p class="bloc-intro">Pour les rencontrer, prenez rendez-vous auprès du secrétariat de mairie, au <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a> ou à <a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a>.</p>
+  <div class="grille-4">
+    <div class="panneau carte-elu">
+      <p class="fonction">{{ e.maire.fonction }}</p>
+      <h3 class="nom">{{ e.maire.nom }}</h3>
+    </div>
+    {%- for a in e.adjoints %}
+    <div class="panneau carte-elu">
+      <p class="fonction">{{ a.fonction | replace: "1er", "1<sup>er</sup>" | replace: "1re", "1<sup>re</sup>" | replace: "2e", "2<sup>e</sup>" | replace: "3e", "3<sup>e</sup>" }}</p>
+      <h3 class="nom">{{ a.nom }}</h3>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<div class="grille-asymetrique bloc">
+  <div class="pile">
+    <section class="panneau" aria-labelledby="titre-conseillers">
+      <h2 id="titre-conseillers" class="h3-like">Les conseillers municipaux</h2>
+      <ul class="liste-noms">
+        {%- for c in e.conseillers %}
+        <li>{{ c.nom }}</li>
+        {%- endfor %}
+      </ul>
+      <p class="note">Le conseil a été élu le {{ e.election }}. Il a choisi le maire et les adjoints le {{ e.installation }}.</p>
+    </section>
+    <section class="panneau" id="commissions" aria-labelledby="titre-commissions">
+      <h2 id="titre-commissions" class="h3-like">Les huit commissions</h2>
+      <ul class="liste-simple">
+        {%- for c in e.commissions %}
+        <li>{{ c }}</li>
+        {%- endfor %}
+      </ul>
+    </section>
+  </div>
+  <div class="pile">
+    <section class="panneau panneau--info" aria-labelledby="titre-publiques">
+      <h2 id="titre-publiques" class="h3-like">Des séances publiques</h2>
+      <p>Toute personne peut assister aux séances du conseil municipal.</p>
+      <p>{% include lien.html url="#seances" texte="Les dernières séances" %}</p>
+    </section>
+    <section class="panneau" aria-labelledby="titre-representants">
+      <h2 id="titre-representants" class="h3-like">Ils représentent la commune</h2>
+      <ul class="liste-simple">
+        {%- for r in e.representants %}
+        <li><strong>{{ r.organisme }}</strong><br>{% include typo.html texte=r.elus %}</li>
+        {%- endfor %}
+      </ul>
+    </section>
+  </div>
+</div>
+
+<section class="bloc" id="projets" aria-labelledby="titre-projets">
+  <h2 id="titre-projets" class="titre-decore">Travaux et projets</h2>
+  <p class="bloc-intro">L'essentiel du bulletin municipal de septembre&nbsp;2026 et des dernières séances.</p>
+  <div class="grille-3">
+    <div class="panneau">
+      <h3>L'Auberge de la Sumène</h3>
+      <p>Ce bâtiment communal est en rénovation depuis janvier&nbsp;2026&nbsp;: le restaurant est réorganisé et l'étage devient un gîte de groupe, avec cinq chambres modulables pour quinze personnes et un accès séparé.</p>
+      <p class="note">Environ 735&nbsp;000&nbsp;€ hors taxes, avec l'aide de l'État, de la Région, du Département et de Sumène Artense communauté.</p>
+    </div>
+    <div class="panneau">
+      <h3>L'eau potable</h3>
+      <p>Pendant la sécheresse de l'été&nbsp;2026, la source de Compier s'est tarie. La commune a été reliée en urgence à la source de la Jalène, à Saint-Étienne-de-Chomeil, et ce raccordement a été consolidé en septembre.</p>
+    </div>
+    <div class="panneau">
+      <h3>Le centre-bourg</h3>
+      <p>On roule désormais à 30&nbsp;km/h dans les rues Mirande, de Chabannes et Doumer et sur la place Jean-Chanut. Quatre tables de pique-nique ont été posées dans le bourg et à Salsignac.</p>
+      <p>Une commission prépare l'aménagement du quartier Claude-Favory.</p>
+    </div>
+  </div>
+  <p class="bloc-suite">{% include lien.html url="https://www.mairie-antignac.fr/bulletin-municipal-informations" texte="Le bulletin municipal « Antignac-infos »" %}</p>
+</section>
+
+<section class="bloc" id="seances" aria-labelledby="titre-seances">
+  <h2 id="titre-seances" class="titre-decore">Les séances du conseil</h2>
+  {%- if e.seances.size > 0 %}
+  <p class="bloc-intro">Ce qui a été examiné depuis les élections, de la séance la plus récente à la plus ancienne.</p>
+  <div class="grille-2 liste-seances">
+    {%- for s in e.seances %}
+    <article class="panneau seance" id="seance-{{ s.date }}">
+      <p class="surtitre">Séance du conseil municipal</p>
+      <h3><time datetime="{{ s.date }}">{{ s.quand | replace: " h", "&nbsp;h" }}</time></h3>
+      <ul>
+        {%- for point in s.ordre_du_jour %}
+        <li>{% include typo.html texte=point %}</li>
+        {%- endfor %}
+      </ul>
+    </article>
+    {%- endfor %}
+  </div>
+  <p class="note bloc-suite">Les points qui concernent une situation individuelle ne sont pas repris ici. Les procès-verbaux complets sont sur le <a href="{{ site.site_officiel_actuel }}/seances-conseil-pv-comptes-rendus">site actuel de la commune</a> et se consultent à la mairie.</p>
+  {%- else %}
+  <div class="panneau">
+    <p>La date et l'ordre du jour des prochaines séances du conseil municipal seront publiés ici, dès leur annonce par la mairie.</p>
+    <p class="note">Toute personne peut demander communication des procès-verbaux du conseil municipal, des budgets et des comptes de la commune et des arrêtés municipaux (article L.&nbsp;2121-26 du code général des collectivités territoriales).</p>
+  </div>
+  {%- endif %}
+</section>
+
+<section class="bloc" id="groupements" aria-labelledby="titre-groupements">
+  <h2 id="titre-groupements" class="titre-decore">La commune et ses groupements</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>Antignac fait partie de <strong>Sumène Artense communauté</strong>, qui réunit seize communes autour d'Ydes, de Saignes et de Champs-sur-Tarentaine-Marchal. Elle s'occupe notamment des déchets, de l'assainissement collectif, de l'urbanisme, de l'accueil de loisirs, du portage de repas et de France services.</p>
+      <p>Son siège est à Saignes, 21&nbsp;rue du Calalet. Téléphone&nbsp;: <a href="tel:+33471406266">04&nbsp;71&nbsp;40&nbsp;62&nbsp;66</a>.</p>
+      <p>{% include lien.html url="https://www.sumene-artense.com/" texte="Le site de Sumène Artense communauté" %}</p>
+    </div>
+    <div class="panneau">
+      <h3>Les autres groupements</h3>
+      <ul class="liste-simple">
+        <li>Syndicat intercommunal de distribution rurale des eaux du Font Marilhou</li>
+        <li>Syndicat départemental d'énergies du Cantal</li>
+        <li>Syndicat mixte du parc naturel régional des Volcans d'Auvergne</li>
+      </ul>
+      <p class="note">D'après la base nationale des intercommunalités (Banatic).</p>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,344 @@
+---
+title: "Vie pratique"
+permalink: /vie-pratique/
+chapo: "Urgences et santé, jours de collecte, eau, horaires du car, école, services à domicile et routes en hiver&nbsp;: les informations utiles au quotidien."
+description: "Vie pratique à Antignac : numéros d'urgence, défibrillateurs, soignants et pharmacies, calendrier de collecte 2027, tri et déchetterie, eau, car C31, école, accueil de loisirs, portage de repas et équipements d'hiver."
+---
+{%- assign m = site.data.mairie -%}
+{%- assign s = site.data.secheresse -%}
+{%- assign c = site.data.collecte -%}
+<nav class="sommaire" aria-label="Sur cette page">
+  <ul>
+    <li><a href="#sante">Urgences et santé</a></li>
+    <li><a href="#collecte">Jours de collecte</a></li>
+    <li><a href="#dechets">Tri et déchets</a></li>
+    <li><a href="#eau">Eau</a></li>
+    {%- if s.actif %}
+    <li><a href="#secheresse">Sécheresse</a></li>
+    {%- endif %}
+    <li><a href="#transport">Car et transport</a></li>
+    <li><a href="#ecole">École et enfance</a></li>
+    <li><a href="#services">Services à domicile</a></li>
+    <li><a href="#hiver">Routes en hiver</a></li>
+    <li><a href="#fibre">Fibre optique</a></li>
+  </ul>
+</nav>
+
+<section class="bloc" id="sante" aria-labelledby="titre-sante">
+  <h2 id="titre-sante" class="titre-decore">Urgences et santé</h2>
+  <ul class="urgences" aria-label="Numéros d'urgence">
+    <li><a href="tel:112"><span class="urgence-numero">112</span><span>Appel d'urgence européen</span></a></li>
+    <li><a href="tel:15"><span class="urgence-numero">15</span><span>SAMU</span></a></li>
+    <li><a href="tel:18"><span class="urgence-numero">18</span><span>Pompiers</span></a></li>
+    <li><a href="tel:17"><span class="urgence-numero">17</span><span>Gendarmerie</span></a></li>
+  </ul>
+  <div class="grille-3">
+    <div class="panneau panneau--accent" id="defibrillateurs">
+      <h3>Défibrillateurs</h3>
+      <p><strong>En service, jour et nuit</strong>&nbsp;: au haras du Châtelet, à l'entrée du manège, à l'extérieur.</p>
+      <p>Celui de la salle polyvalente, rue Claude-Favory, est déclaré <strong>hors service</strong> dans la base nationale des défibrillateurs. Renseignez-vous à la mairie.</p>
+    </div>
+    <div class="panneau">
+      <h3>Maison de santé, à Ydes</h3>
+      <p>Médecin, sage-femme, échographie, kinésithérapie, pédicurie, psychologie, diététique…</p>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="lieu" %}<span>3 rue de la Mine<br>15210 Ydes</span></p>
+      </div>
+      <p>{% include lien.html url="https://www.asnc.fr/professionnels" texte="Les soignants du nord du Cantal et leurs numéros" %}</p>
+    </div>
+    <div class="panneau">
+      <h3>Pas de médecin traitant&nbsp;?</h3>
+      <p>L'association Accès Santé Nord Cantal aide les habitants à trouver un médecin ou un rendez-vous de soins.</p>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33415570012">04 15 57 00 12</a></p>
+      </div>
+      <p class="note">La nuit, le week-end et les jours fériés, appelez le 15.</p>
+    </div>
+    <div class="panneau">
+      <h3>À Saignes</h3>
+      <ul class="liste-simple">
+        <li>Maison médicale, 11 rue Saint-Roch&nbsp;: <a href="tel:+33471406100">04 71 40 61 00</a></li>
+        <li>Pharmacie Guittard-Goutille, 13 place de l'Église&nbsp;: <a href="tel:+33471406202">04 71 40 62 02</a></li>
+      </ul>
+      <p class="note">Une autre pharmacie se trouve à Ydes&nbsp;: Tournemille, <a href="tel:+33471408115">04 71 40 81 15</a>.</p>
+    </div>
+    <div class="panneau">
+      <h3>Gendarmerie d'Ydes</h3>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="lieu" %}<span>6 allée des Templiers<br>15210 Ydes</span></p>
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33471408017">04 71 40 80 17</a></p>
+      </div>
+      <p class="note">En cas d'urgence, appelez le 17.</p>
+    </div>
+    <div class="panneau">
+      <h3>Autres numéros utiles</h3>
+      <ul class="liste-simple">
+        <li><a href="tel:3237"><strong>3237</strong></a>&nbsp;: pharmacie de garde</li>
+        <li><a href="tel:114"><strong>114</strong></a>&nbsp;: urgence par SMS, pour les personnes sourdes ou malentendantes</li>
+        <li><a href="tel:+33472116911"><strong>04 72 11 69 11</strong></a>&nbsp;: centre antipoison de Lyon</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="collecte" aria-labelledby="titre-collecte">
+  <h2 id="titre-collecte" class="titre-decore">Les jours de collecte en {{ c.annee }}</h2>
+  <p class="bloc-intro">Le camion passe le mercredi ou le vendredi, selon la saison. Sortez la poubelle la veille, couvercle fermé, bien visible depuis la route.</p>
+  <h3 class="visuellement-cache">Le rythme de collecte</h3>
+  {% include collecte-annee.html %}
+  <p class="avis-actions"><a class="bouton bouton--pdf" href="{{ '/documents/infos-alertes/' | append: c.pdf | relative_url }}" target="_blank" rel="noopener">{% include icone.html nom="document" %}Le calendrier {{ c.annee }} à imprimer (PDF)<span class="visuellement-cache">, nouvel onglet</span></a></p>
+  <p class="note bloc-suite">Aucune collecte de {{ c.annee }} ne tombe un jour férié. En {{ c.annee }}, les semaines de collecte deviennent les semaines paires&nbsp;: le rythme d'un passage tous les quinze jours, lui, ne change pas.</p>
+</section>
+
+<section class="bloc" id="dechets" aria-labelledby="titre-dechets">
+  <h2 id="titre-dechets" class="titre-decore">Tri et déchets</h2>
+  <div class="grille-3">
+    <div class="panneau">
+      <h3>Trier, c'est obligatoire</h3>
+      <p>Dans les colonnes de tri&nbsp;:</p>
+      <ul>
+        <li><strong>jaune</strong>&nbsp;: emballages en plastique, en métal et en carton, briques alimentaires&nbsp;;</li>
+        <li><strong>verte</strong>&nbsp;: bouteilles, pots, bocaux et flacons en verre&nbsp;;</li>
+        <li><strong>bleue</strong>&nbsp;: journaux, magazines, enveloppes, livres et publicités.</li>
+      </ul>
+      <p class="note">Une poubelle mal triée peut être refusée.</p>
+    </div>
+    <div class="panneau">
+      <h3>Composter</h3>
+      <p>Les restes de repas ne vont plus dans la poubelle ordinaire. Sumène Artense communauté propose un composteur à <strong>10&nbsp;€</strong> par foyer, avec un petit seau offert. Il existe aussi un composteur collectif à Antignac.</p>
+      <p>Demande au <a href="tel:+33471406266">04&nbsp;71&nbsp;40&nbsp;62&nbsp;66</a> ou à <a href="mailto:contact@sumene-artense.com">contact@<wbr>sumene-artense.com</a>.</p>
+    </div>
+    <div class="panneau">
+      <h3>Donner plutôt que jeter</h3>
+      <p>Meubles, vaisselle, vêtements, jeux&nbsp;: à Antignac, la Ressourcerie Terre d'éco leur donne une seconde vie.</p>
+      <p>{% include lien.html url="/vie-locale/#ressourcerie" texte="La Ressourcerie et ses horaires" %}</p>
+    </div>
+  </div>
+  <div class="grille-2 bloc-suite">
+    <div class="panneau panneau--info">
+      <h3>Déchetterie de Bort-les-Orgues</h3>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="lieu" %}<span>Rue des Deux-Eaux, zone du Ruisseau perdu<br>19110 Bort-les-Orgues</span></p>
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33763709537">07 63 70 95 37</a></p>
+        <p>{% include icone.html nom="horloge" %}<span>Du lundi au samedi, <span class="sans-retour">9&nbsp;h&nbsp;–&nbsp;12&nbsp;h</span> et <span class="sans-retour">14&nbsp;h&nbsp;–&nbsp;18&nbsp;h</span>, sauf les jours fériés</span></p>
+      </div>
+      <p class="note">C'est la déchetterie des habitants de Sumène Artense, gratuite pour les particuliers.</p>
+    </div>
+    <div class="panneau">
+      <h3>Déchets verts</h3>
+      <p>Paillage, compost, broyage&nbsp;: le mieux est de les garder au jardin. Sinon, apportez-les à la déchetterie.</p>
+      <p>Les brûler est interdit, à la campagne aussi, et passible d'une amende de 750&nbsp;€.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="eau" aria-labelledby="titre-eau">
+  <h2 id="titre-eau" class="titre-decore">Eau et assainissement</h2>
+  <div class="grille-3">
+    <div class="panneau">
+      <h3>L'eau potable</h3>
+      <p>Abonnement, fuite, coupure&nbsp;: adressez-vous au syndicat des eaux du Font Marilhou.</p>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="lieu" %}<span>Rue de la Mine, 15210 Ydes</span></p>
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33471408120">04 71 40 81 20</a></p>
+        <p>{% include icone.html nom="email" %}<a href="mailto:sidre@wanadoo.fr">sidre@wanadoo.fr</a></p>
+      </div>
+      <p>{% include lien.html url="https://orobnat.sante.gouv.fr/orobnat/afficherPage.do?methode=menu&amp;usd=AEP&amp;idRegion=84" texte="Les derniers contrôles de l'eau, sur le site du ministère de la Santé" %}</p>
+    </div>
+    <div class="panneau">
+      <h3>L'assainissement</h3>
+      <p>Le bourg et Salsignac sont reliés au réseau collectif, géré par Sumène Artense communauté. Ailleurs, chaque maison a son installation.</p>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33471406266">04 71 40 62 66</a></p>
+        <p>{% include icone.html nom="alerte" %}<span>Urgence, hors des heures de bureau&nbsp;: <a href="tel:+33642584076">06 42 58 40 76</a></span></p>
+      </div>
+      <p class="note">Avant de vendre un logement relié au réseau, un contrôle du branchement est obligatoire (230&nbsp;€).</p>
+    </div>
+    <div class="panneau{% if s.actif %} panneau--alerte{% else %} panneau--info{% endif %}">
+      <h3>Sécheresse et usages de l'eau</h3>
+      {%- if s.actif %}
+      <p>Antignac est placée au <strong>{{ s.niveau_libelle }}</strong> sécheresse ({{ s.arrete }}).</p>
+      <p>{% include lien.html url="#secheresse" texte="Les mesures en vigueur" %}</p>
+      {%- else %}
+      <p>Aucune restriction des usages de l'eau n'est en vigueur pour la commune. En période de sécheresse, le préfet peut limiter l'arrosage, le remplissage des piscines ou le lavage des véhicules&nbsp;: la mairie en informe les habitants.</p>
+      <p>Les mesures applicables à votre adresse&nbsp;: <a href="https://vigieau.gouv.fr/" rel="noopener"><strong>vigieau.gouv.fr</strong></a>, le site officiel de l'État.</p>
+      {%- endif %}
+    </div>
+  </div>
+</section>
+
+{%- if s.actif %}
+<section class="bloc" id="secheresse" aria-labelledby="titre-secheresse">
+  <h2 id="titre-secheresse" class="titre-decore">Sécheresse&nbsp;: restrictions des usages de l'eau</h2>
+  <div class="panneau panneau--alerte">
+    <p class="mise-en-avant">Antignac est placée au {{ s.niveau_libelle }} sécheresse ({{ s.arrete }}).</p>
+    <p>Les restrictions peuvent évoluer. Toutes les mesures qui s'appliquent à votre adresse sont détaillées sur <a href="https://vigieau.gouv.fr/" rel="noopener">vigieau.gouv.fr</a>, le site officiel de l'État. Plus d'informations sur <a href="https://www.cantal.gouv.fr" rel="noopener">cantal.gouv.fr</a>.</p>
+  </div>
+</section>
+{%- endif %}
+
+<section class="bloc" id="transport" aria-labelledby="titre-transport">
+  <h2 id="titre-transport" class="titre-decore">Le car et les transports</h2>
+  <p class="bloc-intro">La ligne <strong>C31</strong> des cars Région relie Bort-les-Orgues à Murat, par Ydes, Antignac et Riom-ès-Montagnes. À Antignac, le car s'arrête dans le bourg, devant la mairie.</p>
+  <div class="grille-2">
+    <div class="panneau horaires-car">
+      <div class="tableau-defilant">
+        <table>
+          <caption>Vers Riom-ès-Montagnes et Murat</caption>
+          <thead><tr><th scope="col">Antignac</th><th scope="col">Riom</th><th scope="col">Murat</th><th scope="col">Jours</th></tr></thead>
+          <tbody>
+            <tr><th scope="row" class="heure">5&nbsp;h&nbsp;45</th><td>6&nbsp;h&nbsp;05</td><td>6&nbsp;h&nbsp;49</td><td>Du lundi au vendredi, en période scolaire</td></tr>
+            <tr><th scope="row" class="heure">8&nbsp;h</th><td>8&nbsp;h&nbsp;20</td><td>9&nbsp;h&nbsp;04</td><td>Du lundi au samedi</td></tr>
+            <tr><th scope="row" class="heure">10&nbsp;h&nbsp;59</th><td>11&nbsp;h&nbsp;19</td><td>12&nbsp;h&nbsp;03</td><td>Du lundi au samedi</td></tr>
+            <tr><th scope="row" class="heure">17&nbsp;h&nbsp;15</th><td>17&nbsp;h&nbsp;35</td><td>18&nbsp;h&nbsp;19</td><td>Du lundi au samedi</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">À Murat, correspondance avec les trains.</p>
+    </div>
+    <div class="panneau horaires-car">
+      <div class="tableau-defilant">
+        <table>
+          <caption>Vers Ydes et Bort-les-Orgues</caption>
+          <thead><tr><th scope="col">Antignac</th><th scope="col">Ydes</th><th scope="col">Bort</th><th scope="col">Jours</th></tr></thead>
+          <tbody>
+            <tr><th scope="row" class="heure">10&nbsp;h&nbsp;25</th><td>10&nbsp;h&nbsp;39</td><td><span aria-hidden="true">–</span><span class="visuellement-cache">non desservi</span></td><td>Du lundi au samedi</td></tr>
+            <tr><th scope="row" class="heure">15&nbsp;h&nbsp;32</th><td>15&nbsp;h&nbsp;46</td><td>15&nbsp;h&nbsp;58</td><td>Du lundi au samedi</td></tr>
+            <tr><th scope="row" class="heure">19&nbsp;h&nbsp;44</th><td>19&nbsp;h&nbsp;58</td><td>20&nbsp;h&nbsp;10</td><td>Du lundi au samedi</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">À Ydes, arrêt du stade.</p>
+    </div>
+  </div>
+  <p class="note bloc-suite">Horaires valables jusqu'au 31&nbsp;août&nbsp;2027, donnés à titre indicatif. Pas de car le dimanche ni les jours fériés. Un doute&nbsp;? Appelez le <a href="tel:+33480007000">04&nbsp;8000&nbsp;7000</a>, du lundi au samedi, de 8&nbsp;h à 19&nbsp;h.</p>
+  <div class="grille-3 bloc-suite">
+    <div class="panneau">
+      <h3>Les tarifs en 2027</h3>
+      <p>Le même prix, quelle que soit la distance&nbsp;:</p>
+      <ul class="liste-simple">
+        <li><strong>4&nbsp;€</strong> le trajet, 3&nbsp;€ avec un carnet de six</li>
+        <li><strong>2&nbsp;€</strong> de 4 à 11&nbsp;ans, gratuit avant</li>
+        <li><strong>60&nbsp;€</strong> par mois, 30&nbsp;€ avant 26&nbsp;ans</li>
+      </ul>
+      <p>{% include lien.html url="https://www.laregionvoustransporte.fr/cars-region/cars-region-du-cantal/ligne/c31-bort-les-orgues-murat/" texte="La ligne C31, sur le site de la Région" %}</p>
+    </div>
+    <div class="panneau">
+      <h3>Transport solidaire Atchoum</h3>
+      <p>Pas de voiture pour un rendez-vous ou des courses&nbsp;? Un conducteur solidaire vient vous chercher chez vous. Le trajet coûte 3,75&nbsp;€ jusqu'à 9&nbsp;kilomètres, puis 0,38&nbsp;€ du kilomètre.</p>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33806110444">0 806 110 444</a></p>
+        <p>{% include icone.html nom="externe" %}<a href="https://www.atchoum.eu/" rel="noopener">atchoum.eu</a></p>
+      </div>
+    </div>
+    <div class="panneau">
+      <h3>Taxi</h3>
+      <p>Le taxi que signale la mairie est basé à Mauriac.</p>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="telephone" %}<span>Oliv Taxi&nbsp;: <a href="tel:+33471680364">04 71 68 03 64</a></span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="ecole" aria-labelledby="titre-ecole">
+  <h2 id="titre-ecole" class="titre-decore">École et enfance</h2>
+  <p class="bloc-intro">L'école publique la plus proche est à Vebret, la commune voisine&nbsp;: Antignac est représentée à son conseil d'école. Le collège est à Ydes. Pour une inscription, renseignez-vous à la mairie.</p>
+  <div class="grille-3">
+    <div class="panneau">
+      <h3>École de Vebret</h3>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="lieu" %}<span>4 place de la Forge<br>15240 Vebret</span></p>
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33471402377">04 71 40 23 77</a></p>
+      </div>
+    </div>
+    <div class="panneau">
+      <h3>Collège Georges-Brassens</h3>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="lieu" %}<span>Avenue Victor-Hugo<br>15210 Ydes</span></p>
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33471408366">04 71 40 83 66</a></p>
+      </div>
+    </div>
+    <div class="panneau">
+      <h3>Le car scolaire</h3>
+      <p>Il est gratuit pour les écoliers inscrits avant le 20&nbsp;juillet. Pour les collégiens, il coûte 120&nbsp;€ par an, dont 110&nbsp;€ sont remboursés par Sumène Artense communauté.</p>
+      <p>{% include lien.html url="https://www.sumene-artense.com/vivre-habiter/transport-scolaire/" texte="S'inscrire au transport scolaire" %}</p>
+    </div>
+    <div class="panneau">
+      <h3>De 0 à 6&nbsp;ans</h3>
+      <p>Le relais petite enfance propose des ateliers d'éveil gratuits, le mardi à Vebret, et aide les parents à trouver un mode de garde.</p>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="telephone" %}<span>Par SMS&nbsp;: <a href="tel:+33679610559">06 79 61 05 59</a></span></p>
+        <p>{% include icone.html nom="email" %}<a href="mailto:animations@sumene-artense.com">animations@<wbr>sumene-artense.com</a></p>
+      </div>
+    </div>
+    <div class="panneau">
+      <h3>De 3 à 11&nbsp;ans, pendant les vacances</h3>
+      <p>L'accueil de loisirs est à Ydes, 14 rue Blaise-Pascal. En&nbsp;2027&nbsp;: du 15 au 26&nbsp;février, du 12 au 23&nbsp;avril, du 5&nbsp;juillet au 20&nbsp;août, du 25&nbsp;octobre au 5&nbsp;novembre.</p>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33676931997">06 76 93 19 97</a></p>
+      </div>
+      <p>{% include lien.html url="https://www.sumene-artense.com/vivre-habiter/pole-enfance-jeunesse/accueil-de-loisirs-pour-les-3-11-ans/" texte="Tarifs et inscriptions" %}</p>
+    </div>
+    <div class="panneau">
+      <h3>De 11 à 17&nbsp;ans</h3>
+      <p>Le pôle ados de Sumène Artense communauté organise des animations et des sorties.</p>
+      <p>{% include lien.html url="https://www.sumene-artense.com/vivre-habiter/pole-enfance-jeunesse/animations-ados-11-17-ans/" texte="Le programme du pôle ados" %}</p>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="services" aria-labelledby="titre-services">
+  <h2 id="titre-services" class="titre-decore">Services à domicile</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>Sumène Artense communauté livre des repas aux personnes retraitées, handicapées ou immobilisées par un accident. Chaque repas comprend un potage, une entrée, un plat et sa garniture, un fromage et un dessert, avec des menus adaptés sur prescription médicale.</p>
+      <ul class="liste-coches">
+        <li>quatre livraisons par semaine, pour tous les jours de la semaine&nbsp;;</li>
+        <li>trois repas par semaine au minimum, toute l'année ou pour quelque temps&nbsp;;</li>
+        <li>une demande à faire 72&nbsp;heures à l'avance.</li>
+      </ul>
+    </div>
+    <div class="panneau">
+      <h3>Portage de repas</h3>
+      <p class="tarif"><span class="chiffre-cle">8&nbsp;€</span> le repas livré, en 2027</p>
+      <div class="coordonnees bloc-suite">
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33471406266">04 71 40 62 66</a></p>
+      </div>
+      <p class="note">L'allocation personnalisée d'autonomie (APA) ou une caisse de retraite peuvent prendre en charge une partie du prix.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="hiver" aria-labelledby="titre-hiver">
+  <h2 id="titre-hiver" class="titre-decore">Routes en hiver</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>Du <strong>1<sup>er</sup>&nbsp;novembre au 31&nbsp;mars</strong>, qu'il neige ou non, les véhicules doivent être équipés pour circuler sur toutes les routes du Cantal. Pour une voiture, un utilitaire ou un camping-car, il faut&nbsp;:</p>
+      <ul>
+        <li>soit quatre pneus hiver, ou quatre saisons, marqués du symbole «&nbsp;3PMSF&nbsp;» (une montagne et un flocon)&nbsp;;</li>
+        <li>soit des chaînes ou des chaussettes à neige dans le coffre, pour au moins deux roues motrices.</li>
+      </ul>
+      <p class="note">Arrêté préfectoral n°&nbsp;2021-1221, pris en application de la loi Montagne.</p>
+    </div>
+    <div class="panneau panneau--info">
+      <h3>Avant de prendre la route</h3>
+      <p>Le Conseil départemental publie l'état des routes du Cantal chaque matin d'hiver, sur Inforoute&nbsp;15.</p>
+      <p>{% include lien.html url="https://www.inforoute15.fr/" texte="L'état des routes, sur inforoute15.fr" %}</p>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="fibre" aria-labelledby="titre-fibre">
+  <h2 id="titre-fibre" class="titre-decore">Fibre optique</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>Le réseau public de fibre optique d'Auvergne Très Haut Débit, porté par la Région Auvergne-Rhône-Alpes, dessert le Cantal. Pour savoir si votre logement peut être raccordé, consultez la carte de la fibre, puis contactez l'opérateur de votre choix&nbsp;: il s'occupe des démarches.</p>
+      <p>{% include lien.html url="https://www.auvergne-numerique.fr/carte-fibre-v2/" texte="La carte de la fibre d'Auvergne Numérique" %}</p>
+    </div>
+    <div class="panneau panneau--accent">
+      <h3>Adresse refusée par l'opérateur&nbsp;?</h3>
+      <p>Sur la carte de la fibre, repérez votre maison, cliquez sur son point, puis sur «&nbsp;+&nbsp;infos&nbsp;», et notez la référence qui commence par <strong>IMB/</strong>&nbsp;: donnez-la à l'opérateur, en précisant que l'adresse enregistrée est inexacte.</p>
+    </div>
+  </div>
+</section>
