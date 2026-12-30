@@ -20,17 +20,17 @@
 https://upload.wikimedia.org/wikipedia/commons/4/41/View_of_Antignac_%281%29.jpg  assets/images/vue-du-bourg.jpg  1600  0  0  76
 https://upload.wikimedia.org/wikipedia/commons/4/41/View_of_Antignac_%281%29.jpg  assets/images/vue-du-bourg-900.jpg  900  0  0  78
 
-# La chapelle du Roc-Vignonnet : Antinhactrobador, 19 février 2009, CC BY-SA 3.0
-https://upload.wikimedia.org/wikipedia/commons/e/e9/Antignac_eglise_de_vignonnet.jpg  assets/images/chapelle-roc-vignonnet.jpg  1600  0  0  78
-https://upload.wikimedia.org/wikipedia/commons/e/e9/Antignac_eglise_de_vignonnet.jpg  assets/images/chapelle-roc-vignonnet-900.jpg  900  0  0  78
-
-# Un autorail sur le viaduc de Salsignac : André Knoerr, 1er juin 2009, CC BY-SA 4.0
-https://upload.wikimedia.org/wikipedia/commons/4/40/Viaduc_de_Salsignac_%28Cantal%29.jpg  assets/images/viaduc-de-salsignac.jpg  1600  0  0  78
-https://upload.wikimedia.org/wikipedia/commons/4/40/Viaduc_de_Salsignac_%28Cantal%29.jpg  assets/images/viaduc-de-salsignac-900.jpg  900  0  0  78
+# La chapelle du Roc-Vignonnet en 2003, avant la restauration de sa toiture : EmDee, CC BY-SA 3.0
+https://upload.wikimedia.org/wikipedia/commons/0/06/Chapelle_Notre-Dame_du_Roc-Vignonnet_2003_-_1.JPG  assets/images/chapelle-roc-vignonnet.jpg  1536  0  0  80
+https://upload.wikimedia.org/wikipedia/commons/0/06/Chapelle_Notre-Dame_du_Roc-Vignonnet_2003_-_1.JPG  assets/images/chapelle-roc-vignonnet-900.jpg  900  0  0  78
 
 # Le chevet de l'église Saint-Pierre, au bout de la rue : Père Igor, 26 juin 2014, CC BY-SA 4.0
 https://upload.wikimedia.org/wikipedia/commons/7/78/Antignac_%2815%29_village.JPG  assets/images/eglise-et-rue.jpg  1600  0  0  76
 https://upload.wikimedia.org/wikipedia/commons/7/78/Antignac_%2815%29_village.JPG  assets/images/eglise-et-rue-900.jpg  900  0  0  78
+
+# L'église Saint-Ferréol de Salsignac (la version légère sert aussi à la page Découvrir) : EmDee, 2006, CC BY-SA 3.0
+https://upload.wikimedia.org/wikipedia/commons/e/e7/%C3%89glise_Saint-Ferr%C3%A9ol_de_Salsignac_1.jpg  assets/images/eglise-de-salsignac.jpg  1600  0  0  78
+https://upload.wikimedia.org/wikipedia/commons/e/e7/%C3%89glise_Saint-Ferr%C3%A9ol_de_Salsignac_1.jpg  assets/images/eglise-de-salsignac-900.jpg  900  0  0  80
 
 # ----- Photos des autres pages (Wikimedia Commons) -----
 
@@ -43,9 +43,6 @@ https://upload.wikimedia.org/wikipedia/commons/e/e8/Antignac_eglise_Saint-Victor
 # Découvrir : la chapelle du Roc-Vignonnet sur son rocher : Père Igor, 26 juin 2014, CC BY-SA 4.0
 https://upload.wikimedia.org/wikipedia/commons/b/bd/Antignac_%2815%29_ND_du_Roc-Vignonnet.JPG  assets/images/chapelle-sur-son-rocher.jpg  1200  0  0  78
 
-# Découvrir : l'église de Salsignac : EmDee, 2006, CC BY-SA 3.0
-https://upload.wikimedia.org/wikipedia/commons/e/e7/%C3%89glise_Saint-Ferr%C3%A9ol_de_Salsignac_1.jpg  assets/images/eglise-de-salsignac.jpg  1200  0  0  78
-
 # Découvrir : une maison Renaissance du bourg (rognée à gauche : une voiture) : Père Igor, 26 juin 2014, CC BY-SA 4.0
 https://upload.wikimedia.org/wikipedia/commons/8/89/Antignac_%2815%29_maison_Renaissance.JPG  assets/images/maison-renaissance.jpg  1200  0  13  78
 
@@ -54,9 +51,6 @@ https://upload.wikimedia.org/wikipedia/commons/d/d8/Sumene_river_in_Antignac_%28
 
 # Découvrir : un chemin creux : Tournasol7, 26 mai 2024, CC BY 4.0
 https://upload.wikimedia.org/wikipedia/commons/9/94/Hiking_path_in_Antignac_%281%29.jpg  assets/images/chemin-creux.jpg  1200  0  0  76
-
-# Découvrir : le panneau du PR 16 et de la chapelle : Tournasol7, 26 mai 2024, CC BY 4.0
-https://upload.wikimedia.org/wikipedia/commons/b/b8/Hiking_sign_in_Antignac_%281%29.jpg  assets/images/panneau-randonnee.jpg  800  22  0  78
 
 # ----- Avis de la mairie (Infos & Alertes) -----
 

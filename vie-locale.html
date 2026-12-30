@@ -62,7 +62,7 @@ description: "Vie locale à Antignac : agenda, marché, boulangerie, auberge, Re
 
 <section class="bloc" id="commerces" aria-labelledby="titre-commerces">
   <h2 id="titre-commerces" class="titre-decore">Commerces et artisans d'art</h2>
-  <div class="grille-3 liste-commerces">
+  <div class="grille-4 liste-commerces">
     {%- for c in site.data.commerces %}
     <article class="panneau commerce"{% if c.ancre %} id="{{ c.ancre }}"{% endif %}>
       <p class="surtitre">{{ c.type }}</p>

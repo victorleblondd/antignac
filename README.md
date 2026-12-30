@@ -22,6 +22,7 @@ Informations relevées le 30 décembre 2026.
 - La Région Auvergne-Rhône-Alpes : ligne C31 Bort-les-Orgues – Murat (horaires du 1er septembre 2026 au 31 août 2027) et tarifs 2027.
 - Le Répertoire national des élus et la base nationale des intercommunalités (Banatic) ; le Journal officiel : les associations.
 - L'Insee : population municipale 2025 (285 habitants), recensements depuis 1968, dates du recensement 2027 ; l'IGN, l'API Découpage administratif et la Base adresse nationale : superficie, altitudes, communes voisines, lieux-dits et adresses.
+- Geneawiki et Wikipédia : la réunion des trois communes en 1826, la création de La Monselie en 1870, les personnalités ; la BnF : les livres de François-Paul Raynal.
 - Le ministère de la Culture : Notre-Dame du Roc-Vignonnet (PA00093440), Saint-Pierre-ès-Liens (PA00093441), Saint-Ferréol de Salsignac (PA00093442), viaduc de Salsignac (IA15000011) et autres notices de l'Inventaire général.
 - GéoDAE (défibrillateurs), l'association Accès Santé Nord Cantal et Santé.fr (soignants), l'annuaire de l'éducation (école et collège), VigiEau (sécheresse), la préfecture du Cantal (équipements d'hiver ; arrêté DREAL-AURA-EHN-2026-69).
 
@@ -42,6 +43,8 @@ Les textes sont réécrits pour ce site. Seuls les avis de la mairie et l'arrêt
 - **Conseil municipal** : Marie-Agnès Bremont et Robin Fialip remplacent deux conseillères démissionnaires, d'après les procès-verbaux ; le Répertoire national des élus n'est pas encore à jour.
 - **Site actuel** : il indique encore l'ancienne ligne de car C24 (remplacée par la C31) et l'ancien document d'urbanisme.
 - **Commerces, artisans, hébergements** : horaires et téléphones, à faire relire par chacun.
+- **Photo du viaduc** : aucune photo n'est reprise. Celle de Wikimedia Commons (un autorail sur le viaduc, en 2009) a été transmise par courriel à la personne qui l'a mise en ligne, sans trace de l'accord de son auteur. Une photo prise par la commune, ou l'accord du photographe, permettrait d'en ajouter une.
+- **Photo de la chapelle, sur l'accueil** : elle date de 2003, avant la restauration ; une vue récente prise par la commune la remplacerait avantageusement.
 - **Logo de la commune** : il n'est pas repris ici ; le site montre le blason du Cantal.
 
 ## Ajouter un avis « Infos & Alertes »
@@ -107,14 +110,14 @@ téléphone, horaires, précision et site internet. Les entreprises et les assoc
 ## Photos de l'accueil
 
 L'accueil fait défiler quatre photos (`index.html`, section `heros`) : le bourg dans la vallée, la chapelle du
-Roc-Vignonnet, un autorail sur le viaduc de Salsignac et le chevet de l'église Saint-Pierre. La légende affichée
+Roc-Vignonnet en 2003, l'église Saint-Pierre au bout de la rue et l'église de Salsignac. La légende affichée
 est dans le champ `data-legende` de chaque photo ; le cadrage se règle dans `assets/css/site.css`
 (`.heros-diapo--…`). Les téléphones reçoivent une version plus légère (`…-900.jpg`).
 Le défilement s'arrête avec le bouton pause, au survol, et d'office si le visiteur a demandé moins d'animations.
 
 ## Dessin du viaduc
 
-Le viaduc de Salsignac de la page Découvrir et du pied de page est un dessin original, à l'échelle, d'après les
+Le viaduc de Salsignac de l'accueil, de la page Découvrir et du pied de page est un dessin original, à l'échelle, d'après les
 mesures de l'Inventaire général (14 arches de 10 mètres, 189 mètres de long, 24 mètres de haut) :
 `_includes/viaduc.html`. L'autorail le traverse une fois, sauf si le visiteur a demandé moins d'animations.
 
@@ -176,13 +179,11 @@ GitHub crée alors la Release correspondante (`.github/workflows/publier-version
     [l'église au bout de la rue](https://commons.wikimedia.org/wiki/File:Antignac_(15)_village.JPG),
     [la chapelle sur son rocher](https://commons.wikimedia.org/wiki/File:Antignac_(15)_ND_du_Roc-Vignonnet.JPG),
     [la maison Renaissance](https://commons.wikimedia.org/wiki/File:Antignac_(15)_maison_Renaissance.JPG) (rognée) ;
-  - André Knoerr, 1er juin 2009, licence CC BY-SA 4.0 :
-    [un autorail sur le viaduc de Salsignac](https://commons.wikimedia.org/wiki/File:Viaduc_de_Salsignac_(Cantal).jpg) ;
-  - Antinhactrobador, 19 février 2009, licence CC BY-SA 3.0 :
-    [la chapelle du Roc-Vignonnet](https://commons.wikimedia.org/wiki/File:Antignac_eglise_de_vignonnet.jpg) ;
   - OliBac, 19 juillet 2010, licence CC BY 3.0 :
     [l'église Saint-Pierre](https://commons.wikimedia.org/wiki/File:Antignac_eglise_Saint-Victor.jpg) ;
-  - EmDee, 2006, licence CC BY-SA 3.0 :
-    [l'église de Salsignac](https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Ferr%C3%A9ol_de_Salsignac_1.jpg).
+  - EmDee, licence CC BY-SA 3.0 :
+    [la chapelle du Roc-Vignonnet en 2003](https://commons.wikimedia.org/wiki/File:Chapelle_Notre-Dame_du_Roc-Vignonnet_2003_-_1.JPG),
+    avant la restauration de sa toiture, et
+    [l'église de Salsignac](https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Ferr%C3%A9ol_de_Salsignac_1.jpg) (2006).
 - Photos du camion-benne (Infos & Alertes) : mairie d'Antignac ; la plaque d'immatriculation a été rendue illisible.
 - Blason du Cantal : dessin de Gretaz et contributeurs (Wikimedia Commons), licence CC BY-SA 3.0, image adaptée.

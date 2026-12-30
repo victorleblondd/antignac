@@ -245,8 +245,8 @@ time { font-variant-numeric: tabular-nums; }
 .heros-diapo--active { opacity: 1; }
 .heros-diapo--bourg { background-position: 42% 50%; }
 .heros-diapo--chapelle { background-position: 58% 50%; }
-.heros-diapo--viaduc { background-position: 40% 50%; }
 .heros-diapo--eglise { background-position: 50% 42%; }
+.heros-diapo--salsignac { background-position: 50% 62%; }
 .heros::before {
   content: ""; position: absolute; z-index: -1; inset: 0;
   background:
@@ -357,6 +357,8 @@ time { font-variant-numeric: tabular-nums; }
 .carte-article:hover { transform: translateY(-3px); box-shadow: var(--ombre-forte); }
 .carte-article-image { aspect-ratio: 5 / 3; background: var(--surface-2); overflow: hidden; }
 .carte-article-image img { width: 100%; height: 100%; object-fit: cover; }
+.carte-article-image--dessin { background: linear-gradient(180deg, var(--touche-pale) 0%, var(--surface) 78%); }
+.carte-article-image--dessin svg { display: block; width: 100%; height: 100%; max-width: none; }
 .carte-article-corps { padding: 20px 22px 22px; display: flex; flex-direction: column; flex: 1; }
 .carte-article h3 { font-size: 1.15rem; margin-bottom: .5em; line-height: 1.3; }
 .carte-article h3 a { color: var(--encre); text-decoration: none; }
@@ -675,7 +677,7 @@ td { font-variant-numeric: tabular-nums; }
 .pied-viaduc { background: var(--fond); overflow: hidden; }
 .pied-viaduc svg { display: block; width: 100%; max-width: none; height: clamp(72px, 9vw, 128px); }
 .viaduc-pierre { fill: var(--marque-fond); }
-.viaduc-dessin .viaduc-pierre { fill: #8A6A50; }
+.viaduc-dessin .viaduc-pierre, .carte-article-image--dessin .viaduc-pierre { fill: #8A6A50; }
 .viaduc-train-bleu { fill: #2E7DB8; }
 .viaduc-train-creme { fill: #F6ECD9; }
 .viaduc-train-vitre { fill: #24333F; }
@@ -695,9 +697,6 @@ td { font-variant-numeric: tabular-nums; }
 .viaduc-cote-texte { fill: var(--encre-2); font-family: var(--police-texte); font-size: 30px; font-weight: 700; }
 @media (prefers-color-scheme: dark) { .viaduc-sol { fill: #3E5330; } }
 @media (max-width: 760px) { .viaduc-cotes { display: none; } }
-.viaduc-mesures { list-style: none; margin: 0 0 1rem; padding: 0; display: flex; flex-wrap: wrap; gap: 14px 34px; }
-.viaduc-mesures li { margin: 0; }
-.viaduc-mesures span { color: var(--encre-2); font-size: .95rem; }
 
 /* ---------- Horaires du car (Vie pratique) ---------- */
 .horaires-car caption { text-align: left; font-weight: 700; padding-bottom: 8px; color: var(--encre); }

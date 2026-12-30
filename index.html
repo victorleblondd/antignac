@@ -32,9 +32,9 @@ description: "Antignac (Cantal), village de la vallée de la Sumène : infos et 
   {%- endcomment %}
   <div class="heros-diapos" aria-hidden="true">
     <div class="heros-diapo heros-diapo--bourg heros-diapo--active" data-legende="Le bourg, dans la vallée de la Sumène" style="--photo: url('{{ '/assets/images/vue-du-bourg.jpg' | relative_url }}'); --photo-petite: url('{{ '/assets/images/vue-du-bourg-900.jpg' | relative_url }}')"></div>
-    <div class="heros-diapo heros-diapo--chapelle" data-legende="La chapelle du Roc-Vignonnet" data-photo="{{ '/assets/images/chapelle-roc-vignonnet.jpg' | relative_url }}" data-photo-petite="{{ '/assets/images/chapelle-roc-vignonnet-900.jpg' | relative_url }}"></div>
-    <div class="heros-diapo heros-diapo--viaduc" data-legende="Un autorail sur le viaduc de Salsignac, en 2009" data-photo="{{ '/assets/images/viaduc-de-salsignac.jpg' | relative_url }}" data-photo-petite="{{ '/assets/images/viaduc-de-salsignac-900.jpg' | relative_url }}"></div>
+    <div class="heros-diapo heros-diapo--chapelle" data-legende="La chapelle du Roc-Vignonnet, en 2003" data-photo="{{ '/assets/images/chapelle-roc-vignonnet.jpg' | relative_url }}" data-photo-petite="{{ '/assets/images/chapelle-roc-vignonnet-900.jpg' | relative_url }}"></div>
     <div class="heros-diapo heros-diapo--eglise" data-legende="L'église Saint-Pierre, au bout de la rue" data-photo="{{ '/assets/images/eglise-et-rue.jpg' | relative_url }}" data-photo-petite="{{ '/assets/images/eglise-et-rue-900.jpg' | relative_url }}"></div>
+    <div class="heros-diapo heros-diapo--salsignac" data-legende="L'église Saint-Ferréol, à Salsignac" data-photo="{{ '/assets/images/eglise-de-salsignac.jpg' | relative_url }}" data-photo-petite="{{ '/assets/images/eglise-de-salsignac-900.jpg' | relative_url }}"></div>
   </div>
   <div class="conteneur">
     <div class="heros-contenu">
@@ -53,8 +53,8 @@ description: "Antignac (Cantal), village de la vallée de la Sumène : infos et 
       <button type="button" class="heros-pause" data-pause aria-label="Mettre en pause le diaporama">{% include icone.html nom="pause" classe="icone-pause" %}{% include icone.html nom="lecture" classe="icone-lecture" %}</button>
       <button type="button" class="heros-point" data-diapo="0" aria-label="Photo 1 sur 4 : le bourg" aria-current="true"></button>
       <button type="button" class="heros-point" data-diapo="1" aria-label="Photo 2 sur 4 : la chapelle du Roc-Vignonnet"></button>
-      <button type="button" class="heros-point" data-diapo="2" aria-label="Photo 3 sur 4 : le viaduc de Salsignac"></button>
-      <button type="button" class="heros-point" data-diapo="3" aria-label="Photo 4 sur 4 : l'église Saint-Pierre"></button>
+      <button type="button" class="heros-point" data-diapo="2" aria-label="Photo 3 sur 4 : l'église Saint-Pierre"></button>
+      <button type="button" class="heros-point" data-diapo="3" aria-label="Photo 4 sur 4 : l'église de Salsignac"></button>
     </div>
   </div>
 </section>
@@ -149,7 +149,7 @@ description: "Antignac (Cantal), village de la vallée de la Sumène : infos et 
         </div>
       </article>
       <article class="carte carte-article carte-article--photo">
-        <div class="carte-article-image"><img src="{{ '/assets/images/viaduc-de-salsignac-900.jpg' | relative_url }}" alt="" width="900" height="602" loading="lazy"></div>
+        <div class="carte-article-image carte-article-image--dessin">{% include viaduc.html mode="carte" %}</div>
         <div class="carte-article-corps">
           <p class="surtitre">Sur l'ancienne ligne de Neussargues</p>
           <h3><a class="lien-etendu" href="{{ '/decouvrir/' | relative_url }}#viaduc">Le viaduc de Salsignac</a></h3>
