@@ -1,0 +1,75 @@
+# Fichiers que GitHub va chercher automatiquement et ajouter au site
+# (programme : outils/recuperer_fichiers.py, lancé par .github/workflows/recuperer-fichiers.yml).
+#
+# Une ligne par fichier :
+#   adresse-source   chemin-dans-le-site   [largeur maximale]   [rognage en bas, en %]   [rognage à gauche, en %]   [qualité JPEG]   [flou=zones]
+# - Si le chemin se termine par .pdf et que la source est une image (affiche), elle est convertie en PDF A4.
+#   Plusieurs images séparées par « | » (sans espace) donnent un PDF de plusieurs pages.
+#   Une image haute qui contient deux pages se coupe avec « #haut-bas », en % de sa hauteur :
+#   adresse#0-62|adresse#62-100 donne un PDF de deux pages.
+#   « ;masque=gauche-haut-droite-bas » (en % aussi) recouvre une zone, par exemple un nom de personne.
+# - Pour une photo .jpg : la troisième colonne donne la largeur maximale, la quatrième et la cinquième
+#   (facultatives) la part retirée en bas et à gauche de la photo, la sixième (facultative) la qualité JPEG
+#   (82 si rien n'est indiqué) et la septième (facultative) les zones à rendre illisibles, par exemple une
+#   plaque d'immatriculation : flou=gauche-haut-droite-bas, en % de la photo ; plusieurs zones séparées par « , ».
+# - Un fichier déjà présent dans le site n'est jamais téléchargé une deuxième fois.
+
+# ----- Photos de l'accueil (Wikimedia Commons), en deux tailles : grand écran et téléphone -----
+
+# Le bourg dans la vallée : Tournasol7, 26 mai 2024, CC BY 4.0
+https://upload.wikimedia.org/wikipedia/commons/4/41/View_of_Antignac_%281%29.jpg  assets/images/vue-du-bourg.jpg  1600  0  0  76
+https://upload.wikimedia.org/wikipedia/commons/4/41/View_of_Antignac_%281%29.jpg  assets/images/vue-du-bourg-900.jpg  900  0  0  78
+
+# La chapelle du Roc-Vignonnet : Antinhactrobador, 19 février 2009, CC BY-SA 3.0
+https://upload.wikimedia.org/wikipedia/commons/e/e9/Antignac_eglise_de_vignonnet.jpg  assets/images/chapelle-roc-vignonnet.jpg  1600  0  0  78
+https://upload.wikimedia.org/wikipedia/commons/e/e9/Antignac_eglise_de_vignonnet.jpg  assets/images/chapelle-roc-vignonnet-900.jpg  900  0  0  78
+
+# Un autorail sur le viaduc de Salsignac : André Knoerr, 1er juin 2009, CC BY-SA 4.0
+https://upload.wikimedia.org/wikipedia/commons/4/40/Viaduc_de_Salsignac_%28Cantal%29.jpg  assets/images/viaduc-de-salsignac.jpg  1600  0  0  78
+https://upload.wikimedia.org/wikipedia/commons/4/40/Viaduc_de_Salsignac_%28Cantal%29.jpg  assets/images/viaduc-de-salsignac-900.jpg  900  0  0  78
+
+# Le chevet de l'église Saint-Pierre, au bout de la rue : Père Igor, 26 juin 2014, CC BY-SA 4.0
+https://upload.wikimedia.org/wikipedia/commons/7/78/Antignac_%2815%29_village.JPG  assets/images/eglise-et-rue.jpg  1600  0  0  76
+https://upload.wikimedia.org/wikipedia/commons/7/78/Antignac_%2815%29_village.JPG  assets/images/eglise-et-rue-900.jpg  900  0  0  78
+
+# ----- Photos des autres pages (Wikimedia Commons) -----
+
+# Mairie : la mairie et le monument aux morts : Tournasol7, 26 mai 2024, CC BY 4.0
+https://upload.wikimedia.org/wikipedia/commons/e/e8/Town_hall_of_Antignac_Cantal_%281%29.jpg  assets/images/mairie.jpg  1400  0  0  78
+
+# Découvrir : la façade de l'église Saint-Pierre : OliBac, 19 juillet 2010, CC BY 3.0
+https://upload.wikimedia.org/wikipedia/commons/e/e8/Antignac_eglise_Saint-Victor.jpg  assets/images/eglise-saint-pierre.jpg  1200  0  0  78
+
+# Découvrir : la chapelle du Roc-Vignonnet sur son rocher : Père Igor, 26 juin 2014, CC BY-SA 4.0
+https://upload.wikimedia.org/wikipedia/commons/b/bd/Antignac_%2815%29_ND_du_Roc-Vignonnet.JPG  assets/images/chapelle-sur-son-rocher.jpg  1200  0  0  78
+
+# Découvrir : l'église de Salsignac : EmDee, 2006, CC BY-SA 3.0
+https://upload.wikimedia.org/wikipedia/commons/e/e7/%C3%89glise_Saint-Ferr%C3%A9ol_de_Salsignac_1.jpg  assets/images/eglise-de-salsignac.jpg  1200  0  0  78
+
+# Découvrir : une maison Renaissance du bourg (rognée à gauche : une voiture) : Père Igor, 26 juin 2014, CC BY-SA 4.0
+https://upload.wikimedia.org/wikipedia/commons/8/89/Antignac_%2815%29_maison_Renaissance.JPG  assets/images/maison-renaissance.jpg  1200  0  13  78
+
+# Découvrir : la Sumène : Tournasol7, 26 mai 2024, CC BY 4.0
+https://upload.wikimedia.org/wikipedia/commons/d/d8/Sumene_river_in_Antignac_%281%29.jpg  assets/images/la-sumene.jpg  1200  0  0  78
+
+# Découvrir : un chemin creux : Tournasol7, 26 mai 2024, CC BY 4.0
+https://upload.wikimedia.org/wikipedia/commons/9/94/Hiking_path_in_Antignac_%281%29.jpg  assets/images/chemin-creux.jpg  1200  0  0  76
+
+# Découvrir : le panneau du PR 16 et de la chapelle : Tournasol7, 26 mai 2024, CC BY 4.0
+https://upload.wikimedia.org/wikipedia/commons/b/b8/Hiking_sign_in_Antignac_%281%29.jpg  assets/images/panneau-randonnee.jpg  800  22  0  78
+
+# ----- Avis de la mairie (Infos & Alertes) -----
+
+# 18 décembre 2026 : calendrier 2027 de la collecte (PDF de Sumène Artense communauté)
+https://www.sumene-artense.com/app/uploads/1/2026/12/CALENDRIER-OM-2027-ANTIGNAC.pdf  documents/infos-alertes/2026-12-18-calendrier-collecte-2027.pdf
+
+# 15 décembre 2026 : vente du camion-benne (de profil, puis de face : la plaque est rendue illisible)
+https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/14401466316b0ec8dda7ff18.20177244-1796131037.jpg/7784c1928ffccbc459e49bd049aada2d  assets/images/avis/camion-benne-profil.jpg  640
+https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/17326802246b0ec8d6ace207.38097372-1796131030.jpg/80acb918b5502278642b1060a8eb65c4  assets/images/avis/camion-benne-avant.jpg  480  20  0  82  flou=85.2-56.6-90.4-60.4
+
+# ----- Affichage légal -----
+
+# 10 décembre 2026 : approbation du plan local d'urbanisme intercommunal (Sumène Artense communauté)
+https://www.sumene-artense.com/app/uploads/1/2026/12/026-APPROBATION-PLUI.pdf  documents/affichage-legal/2026-12-10-approbation-plui.pdf
+
+# L'arrêté préfectoral du 20 octobre 2026 (prospections botaniques) a été déposé directement dans documents/affichage-legal/.
