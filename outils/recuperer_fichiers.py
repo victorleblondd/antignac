@@ -12,12 +12,17 @@
   d'immatriculation : « flou=gauche-haut-droite-bas », en % des dimensions de la photo d'origine,
   les zones étant séparées par des virgules.
 - Un fichier déjà présent n'est jamais retéléchargé.
+- Les demandes sont espacées, et la même photo voulue en deux tailles n'est téléchargée qu'une fois :
+  Wikimedia Commons refuse les demandes trop rapprochées (erreur 429).
 
 Lancé automatiquement par GitHub (.github/workflows/recuperer-fichiers.yml).
 """
+import functools
 import io
 import os
 import sys
+import time
+import urllib.error
 import urllib.request
 
 import img2pdf
@@ -26,12 +31,25 @@ from PIL import Image, ImageOps
 LISTE = "outils/fichiers-a-recuperer.txt"
 AGENT = "SiteCommuneAntignac/1.0 (https://github.com/victorleblondd/antignac)"
 A4 = (img2pdf.mm_to_pt(210), img2pdf.mm_to_pt(297))
+ATTENTES = (3, 30, 90)  # secondes avant la première demande, puis avant chaque nouvel essai après une erreur 429
+ATTENTE_MAX = 300  # au-delà, le fichier est compté en échec et repris au lancement suivant
 
 
+@functools.lru_cache(maxsize=2)
 def telecharger(url):
     requete = urllib.request.Request(url, headers={"User-Agent": AGENT})
-    with urllib.request.urlopen(requete, timeout=60) as reponse:
-        return reponse.read()
+    demandee = 0  # délai réclamé par le site lui-même (en-tête Retry-After)
+    for essai, attente in enumerate(ATTENTES, start=1):
+        time.sleep(max(attente, demandee))
+        try:
+            with urllib.request.urlopen(requete, timeout=60) as reponse:
+                return reponse.read()
+        except urllib.error.HTTPError as erreur:
+            delai = erreur.headers.get("Retry-After") or ""
+            demandee = int(delai) if delai.isdigit() else 0
+            if erreur.code != 429 or essai == len(ATTENTES) or demandee > ATTENTE_MAX:
+                raise
+            print(f"Trop de demandes, nouvel essai plus tard : {url}")
 
 
 def rendre_illisible(image, zones):
