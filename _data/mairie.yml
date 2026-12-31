@@ -13,6 +13,14 @@ email: "mairie.antignac@orange.fr"
 
 facebook: "https://www.facebook.com/profile.php?id=61578523703987"
 
+# Fermeture exceptionnelle du secrétariat (congés, travaux…). La phrase s'affiche sous les horaires et disparaît
+# toute seule après la date « au » ; pendant la fermeture, le jour en cours n'est pas mis en évidence.
+# Sans fermeture prévue : texte: ""
+fermeture:
+  du: "2026-12-21"
+  au: "2027-01-05"
+  texte: "Secrétariat fermé du 21&nbsp;décembre&nbsp;2026 au 5&nbsp;janvier&nbsp;2027 inclus."
+
 # Horaires d'ouverture du secrétariat de mairie
 # (champs facultatifs : matin, apres_midi ; ferme: true pour un jour de fermeture)
 horaires_court: "le lundi et le mardi toute la journée, le jeudi et le vendredi matin"

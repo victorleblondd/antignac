@@ -4,3 +4,8 @@
   <div data-jour="{{ forloop.index }}"{% if h.ferme %} class="ferme"{% endif %}><dt>{{ h.jour }}</dt><dd>{% if h.ferme %}Fermée{% else %}{% if h.matin %}<span class="sans-retour">{{ h.matin }}</span>{% endif %}{% if h.apres_midi %} <span class="sans-retour">{{ h.apres_midi }}</span>{% endif %}{% endif %}</dd></div>
   {%- endunless %}{% endfor %}
 </dl>
+{%- assign fermeture = m.fermeture -%}
+{%- assign aujourdhui = site.time | date: "%Y-%m-%d" -%}
+{%- if fermeture.texte and fermeture.texte != "" and fermeture.au >= aujourdhui %}
+<p class="note" data-fermeture-du="{{ fermeture.du }}" data-fermeture-au="{{ fermeture.au }}">{{ fermeture.texte }}</p>
+{%- endif %}

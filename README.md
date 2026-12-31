@@ -137,7 +137,7 @@ GitHub crée alors la Release correspondante (`.github/workflows/publier-version
 
 | À modifier | Fichier |
 |---|---|
-| Adresse, téléphone, courriel, horaires de la mairie | `_data/mairie.yml` |
+| Adresse, téléphone, courriel, horaires de la mairie, fermeture exceptionnelle du secrétariat | `_data/mairie.yml` |
 | Maire, adjoints, conseillers, commissions, représentants, séances du conseil | `_data/elus.yml` |
 | Collecte des ordures ménagères | `_data/collecte.yml` |
 | Rendez-vous | `_data/agenda.yml` |

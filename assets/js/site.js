@@ -127,9 +127,16 @@
     });
   }
 
-  /* ----- Horaires : met en évidence le jour en cours (couleur et mention « aujourd'hui ») ----- */
+  /* ----- Fermeture exceptionnelle de la mairie : la phrase disparaît une fois la date passée ----- */
+  var mairieFermee = false;
+  Array.prototype.forEach.call(document.querySelectorAll('[data-fermeture-au]'), function (el) {
+    if (ici.iso > el.getAttribute('data-fermeture-au')) { el.hidden = true; }
+    else if (ici.iso >= el.getAttribute('data-fermeture-du')) { mairieFermee = true; }
+  });
+
+  /* ----- Horaires : met en évidence le jour en cours (couleur et mention « aujourd'hui »), sauf fermeture ----- */
   Array.prototype.forEach.call(document.querySelectorAll('dl.horaires [data-jour]'), function (ligne) {
-    if (+ligne.getAttribute('data-jour') !== ici.jour) { return; }
+    if (mairieFermee || +ligne.getAttribute('data-jour') !== ici.jour) { return; }
     ligne.classList.add('aujourdhui');
     var jour = ligne.querySelector('dt');
     if (jour) {
